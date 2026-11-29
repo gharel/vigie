@@ -36,6 +36,40 @@
   },
   "items": [
     {
+      "id": "fsh:a6454de97aa8ba8e",
+      "sourceId": "fsh",
+      "kind": "consultation",
+      "title": "Avis d’Appel d’offres – Remplacement des sols souples en site occupé – Résidence PORT MAGENTA",
+      "summary": "#top .av-post-metadata-container.av-kfpd1q0k-c94a9810fc170c8b122cb8bef027931a{\ncolor:#bfbfbf;\n}\n\n29/11/2026\n\n.flex_column.av-keinxhp5-aec6709f9b1ca71e98bc61da82ce6be0{\nborder-radius:0px 0px 0px 0px;\npadding:20px 0px 0px 0px;\nbackground:url(https://www.fsh.nc/wp-content/uploads/2019/11/bk_chevron_bleu-1.png) 100% 50% no-repeat scroll ;\n}\n\nAvis d’Appel d’offres – Remplacement des sols souples en site occupé – Résidence PORT MAGENTA\n\nLe Fonds Calédonien de l’Habitat, informe les entrepreneurs qu’il lance un appel d’offres ouvert pour le remplacement des sols souples en site occupé – Résidence PORT MAGENTA – Commune de Nouméa\n\nIl est demandé aux prestataires qui retirent les fichiers numériques sur le site www.fsh.nc d’envoyer un courriel à l’attention de mjkari@fsh.nc et flapetite@fsh.nc, avec comme objet « Remplacement des sols souples – PORT MAGENTA », sans autre formalité.\n\nCet envoi aura pour seul but d’établir la liste des courriels des prestataires qui ont retiré ces dossiers pour pouvoir les contacter en cas de modification avant la fin de l’appel d’offres.\n\nLes offres devront parvenir au FSH au plus tard le Vendredi 18/12/2026 à 11h00. (Dépôt des dossiers par l’entrée Fournisseurs)\n\nDossier d’appel d’offres téléchargeable ci-dessous :\n\nAvis d’appel d’offres Sol souples POM\n\nPièce 00 – RPAO PPI 2026- SOL SOUPLE\n\nPièce n°01 – AE – PPI SOL SOUPLE\n\nPièce n°02 – CCAP – PPI SOL SOUPLE\n\nPièce N°03- CCTP- PPI SOL SOUPLE\n\nPièce N°04-DPGF-PDG-PPI SOL SOUPLE\n\nPièce N°04-DPGF-PPI SOL SOUPLE\n\nPartager cet articlePartager sur Facebook\nPartager par Mail",
+      "url": "https://www.fsh.nc/appels-offres/avis-dappel-doffres-remplacement-des-sols-souples-en-site-occupe-residence-port-magenta/?utm_source=rss&utm_medium=rss&utm_campaign=avis-dappel-doffres-remplacement-des-sols-souples-en-site-occupe-residence-port-magenta",
+      "publishedAt": "2026-11-29T20:26:16.000Z",
+      "deadline": "2026-12-18T11:00:00+11:00",
+      "tags": [
+        "appels offres"
+      ],
+      "firstSeen": "2026-11-29T21:51:36.269Z",
+      "lastSeen": "2026-11-29T21:51:36.269Z"
+    },
+    {
+      "id": "marchespublics-nc:e6t-3585",
+      "sourceId": "marchespublics-nc",
+      "kind": "consultation",
+      "title": "CONFECTION ET LIVRAISON DE REPAS - CANTINE SCOLAIRE ANNEES 2027, 2028, 2029 et 2030 - COMMUNE DE BOULOUPARIS",
+      "summary": "Le présent appel d’offres concerne la prestation de confection et de livraison de repas en liaison chaude dans les deux écoles publiques de Boulouparis (maternelle : Marthe Bourgine et son annexe de Nassirah/primaire : Daniel Mathieu) pour les années 2027, 2028, 2029 et 2030.",
+      "reference": "98_2_02_27_S_020",
+      "buyer": "Ville de Boulouparis",
+      "buyerLocation": "Boulouparis",
+      "location": "NOUVELLE-CALÉDONIE",
+      "nature": "Services",
+      "procedure": "Appel d'offres ouvert",
+      "procedureCode": "AOO",
+      "url": "https://portail.marchespublics.nc/entreprise/consultation/3585?orgAcronyme=e6t",
+      "publishedAt": "2026-11-30T00:00:00+11:00",
+      "deadline": "2026-12-31T14:00:00+11:00",
+      "firstSeen": "2026-11-29T21:51:22.788Z",
+      "lastSeen": "2026-11-29T21:51:22.788Z"
+    },
+    {
       "id": "lexpol-marches:6dce08ec3e04846a",
       "sourceId": "lexpol-marches",
       "kind": "consultation",
@@ -11183,7 +11217,9 @@
       "publishedAt": "2026-10-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
       "lastSeen": "2026-11-29T03:51:04.658Z",
-      "seed": true
+      "seed": true,
+      "gone": true,
+      "goneAt": "2026-11-29T21:52:33.850Z"
     },
     {
       "id": "ville-dumbea:2d7a0af2ddec8664",
@@ -11194,7 +11230,9 @@
       "publishedAt": "2026-10-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
       "lastSeen": "2026-11-29T03:51:04.658Z",
-      "seed": true
+      "seed": true,
+      "gone": true,
+      "goneAt": "2026-11-29T21:52:33.850Z"
     },
     {
       "id": "cps-appels-offres:9b7f9c379d07b89e",
