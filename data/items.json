@@ -36,6 +36,101 @@
   },
   "items": [
     {
+      "id": "lexpol-marches:7b03369c44a97982",
+      "sourceId": "lexpol-marches",
+      "kind": "consultation",
+      "title": "Acquisition et installation de matériels et logiciels informatiques – Tranche 1 02/12/2026",
+      "summary": "COMMUNE DE UTUROA - Acquisition et installation de matériels et logiciels informatiques – Tranche 1 02/12/2026 Voir l'annonce >",
+      "buyer": "COMMUNE DE UTUROA",
+      "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=319247&rech=0&page=1",
+      "firstSeen": "2026-12-03T05:23:42.078Z",
+      "lastSeen": "2026-12-03T05:23:42.078Z"
+    },
+    {
+      "id": "lexpol-marches:f10d31f821c7bd0a",
+      "sourceId": "lexpol-marches",
+      "kind": "consultation",
+      "title": "Ville de Arue - Avis d'attribution - Travaux de réhabilitation de la salle omnisport du complexe sportif Boris Leontieff en vue des jeux du pacifique de 2027 02/12/2026",
+      "summary": "Ville de Arue - Avis d'attribution - Travaux de réhabilitation de la salle omnisport du complexe sportif Boris Leontieff en vue des jeux du pacifique de 2027 02/12/2026 Voir l'annonce >",
+      "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=318875&rech=0&page=1",
+      "firstSeen": "2026-12-03T05:23:42.078Z",
+      "lastSeen": "2026-12-03T05:23:42.078Z"
+    },
+    {
+      "id": "lexpol-marches:804769acb10ad466",
+      "sourceId": "lexpol-marches",
+      "kind": "consultation",
+      "title": "Ville de Arue - Avis d'attribution - Renouvellement et extension du réseau de vidéoprotection sur les espaces publics de la Ville de Arue 02/12/2026",
+      "summary": "Ville de Arue - Avis d'attribution - Renouvellement et extension du réseau de vidéoprotection sur les espaces publics de la Ville de Arue 02/12/2026 Voir l'annonce >",
+      "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=318935&rech=0&page=1",
+      "firstSeen": "2026-12-03T05:23:42.078Z",
+      "lastSeen": "2026-12-03T05:23:42.078Z"
+    },
+    {
+      "id": "cps-appels-offres:2edfa243a4961c1c",
+      "sourceId": "cps-appels-offres",
+      "kind": "consultation",
+      "title": "Digitisation of Conference Meeting Papers, Reports and Photographs",
+      "reference": "RFQ26-10794",
+      "location": "New Caledonia",
+      "nature": "Services",
+      "status": "Advertised",
+      "url": "https://www.spc.int/procurement/tenders/digitisation-of-conference-meeting-papers-reports-and-photographs",
+      "publishedAt": "2026-12-03T00:51:08.000Z",
+      "deadline": "2026-12-17T12:00:00.000Z",
+      "firstSeen": "2026-12-03T05:23:59.692Z",
+      "lastSeen": "2026-12-03T05:23:59.692Z"
+    },
+    {
+      "id": "cps-appels-offres:add25f0ed41df276",
+      "sourceId": "cps-appels-offres",
+      "kind": "consultation",
+      "title": "Review and update of the existing data governance training modules",
+      "reference": "RFQ26-10988",
+      "location": "Home Based",
+      "nature": "Services",
+      "status": "Advertised",
+      "url": "https://www.spc.int/procurement/tenders/review-and-update-of-the-existing-data-governance-training-modules",
+      "publishedAt": "2026-12-03T00:37:29.000Z",
+      "deadline": "2026-12-17T12:00:00.000Z",
+      "firstSeen": "2026-12-03T05:23:59.692Z",
+      "lastSeen": "2026-12-03T05:23:59.692Z"
+    },
+    {
+      "id": "province-nord:8896fb916bb07878",
+      "sourceId": "province-nord",
+      "kind": "consultation",
+      "title": "TRAVAUX DE CONSTRUCTION DU DOCK MUNICIPAL",
+      "reference": "20261203",
+      "buyer": "Commune de Ouégoa",
+      "nature": "Travaux",
+      "status": "Ouvert",
+      "url": "https://marchespublics.province-nord.nc/sallemarche.aspx",
+      "publishedAt": "2026-12-03T10:00:00+11:00",
+      "deadline": "2027-01-15T11:00:00+11:00",
+      "firstSeen": "2026-12-03T05:21:31.995Z",
+      "lastSeen": "2026-12-03T05:21:31.995Z"
+    },
+    {
+      "id": "marches-publics-etat:g7h-3111307",
+      "sourceId": "marches-publics-etat",
+      "kind": "consultation",
+      "title": "LA FOURNITURE ET LA LIVRAISON DE PRODUITS DE PANIFICATION AU PROFIT DES FORCES ARMEES DE LA NOUVELLE-CALEDONIE (FANC) SUR LES SITES DE",
+      "summary": "LA FOURNITURE ET LA LIVRAISON DE PRODUITS DE PANIFICATION AU PROFIT DES FORCES ARMEES DE LA NOUVELLE-CALEDONIE (FANC) SUR LES SITES DE NOUMEA, PLUM ET LES BÂTIMENTS NAVIGANTS.",
+      "reference": "2026-024",
+      "buyer": "Ministère des armées",
+      "location": "(988) Nouvelle-Calédonie, Nouvelle Calédonie",
+      "nature": "Fournitures",
+      "procedure": "Appel d'offres ouvert",
+      "procedureCode": "AOO",
+      "url": "https://www.marches-publics.gouv.fr/app.php/entreprise/consultation/3111307?orgAcronyme=g7h",
+      "publishedAt": "2026-12-03T00:00:00+11:00",
+      "deadline": "2027-01-04T01:30:00+11:00",
+      "lots": 3,
+      "firstSeen": "2026-12-03T05:23:55.272Z",
+      "lastSeen": "2026-12-03T05:23:55.272Z"
+    },
+    {
       "id": "lexpol-marches:4dbfb09882311433",
       "sourceId": "lexpol-marches",
       "kind": "consultation",
@@ -45,7 +140,7 @@
       "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=318810&rech=0&page=1",
       "deadline": "2026-12-28T00:00:00+11:00",
       "firstSeen": "2026-12-02T04:47:42.503Z",
-      "lastSeen": "2026-12-02T04:47:42.503Z"
+      "lastSeen": "2026-12-03T05:23:42.078Z"
     },
     {
       "id": "lexpol-marches:22fdf7c3daf357c9",
@@ -57,7 +152,7 @@
       "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=319008&rech=0&page=1",
       "deadline": "2027-01-07T00:00:00+11:00",
       "firstSeen": "2026-12-02T04:47:42.503Z",
-      "lastSeen": "2026-12-02T04:47:42.503Z"
+      "lastSeen": "2026-12-03T05:23:42.078Z"
     },
     {
       "id": "lexpol-marches:812befe5e79261b6",
@@ -69,7 +164,7 @@
       "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=319009&rech=0&page=1",
       "deadline": "2027-01-07T00:00:00+11:00",
       "firstSeen": "2026-12-02T04:47:42.503Z",
-      "lastSeen": "2026-12-02T04:47:42.503Z"
+      "lastSeen": "2026-12-03T05:23:42.078Z"
     },
     {
       "id": "lexpol-marches:6fddbc6fcbf9d138",
@@ -81,7 +176,7 @@
       "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=319010&rech=0&page=1",
       "deadline": "2027-01-07T00:00:00+11:00",
       "firstSeen": "2026-12-02T04:47:42.503Z",
-      "lastSeen": "2026-12-02T04:47:42.503Z"
+      "lastSeen": "2026-12-03T05:23:42.078Z"
     },
     {
       "id": "lexpol-marches:2d22dd515db7f2b0",
@@ -108,7 +203,7 @@
       "publishedAt": "2026-12-02T04:12:21.000Z",
       "deadline": "2026-12-16T12:00:00.000Z",
       "firstSeen": "2026-12-02T04:47:59.181Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:c3ee00a72f65de9a",
@@ -123,7 +218,7 @@
       "publishedAt": "2026-12-02T04:02:40.000Z",
       "deadline": "2026-12-13T12:00:00.000Z",
       "firstSeen": "2026-12-02T04:47:59.181Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:5c60a6ba4938fa27",
@@ -138,7 +233,7 @@
       "publishedAt": "2026-12-01T22:15:27.000Z",
       "deadline": "2026-12-22T12:00:00.000Z",
       "firstSeen": "2026-12-02T04:47:59.181Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:3494aacd9321b186",
@@ -153,7 +248,83 @@
       "publishedAt": "2026-12-01T21:33:22.000Z",
       "deadline": "2026-12-07T12:00:00.000Z",
       "firstSeen": "2026-12-02T04:47:59.181Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
+    },
+    {
+      "id": "lnc-legales:41cf3c0023c18d48",
+      "sourceId": "lnc-legales",
+      "kind": "consultation",
+      "title": "Aménagement de la liaison routière Hyehen (Hienghène) / Bwapanu (Kaala Gomen) - Travaux de la Tran...",
+      "summary": "N° de Consultation : 2026/S3468 Aménagement de la liaison routière Hyehen (Hienghène) / Bwapanu (Kaala Gomen) - Travaux de la Tran...",
+      "reference": "2026/S3468",
+      "buyer": "PROVINCE NORD DAF",
+      "url": "https://legales.lnc.nc/annonce/province-nord-daf-direction-de-lamenagement-et-du-foncier-02-12-2026-32316",
+      "publishedAt": "2026-12-02T00:00:00+11:00",
+      "firstSeen": "2026-12-03T05:20:46.353Z",
+      "lastSeen": "2026-12-03T05:20:46.353Z"
+    },
+    {
+      "id": "lnc-legales:17ac4a446edb7130",
+      "sourceId": "lnc-legales",
+      "kind": "consultation",
+      "title": "AMENAGEMENT DE LA LIAISON ROUTIERE HYEHEN (HIENGHENE) BWAPANU (KAALA-GOMEN) - Voirie de la Tranche 2 ...",
+      "summary": "N° de Consultation : 2026/S3467 AMENAGEMENT DE LA LIAISON ROUTIERE HYEHEN (HIENGHENE) BWAPANU (KAALA-GOMEN) - Voirie de la Tranche 2 ...",
+      "reference": "2026/S3467",
+      "buyer": "PROVINCE NORD DAF",
+      "url": "https://legales.lnc.nc/annonce/province-nord-daf-direction-de-lamenagement-et-du-foncier-02-12-2026-32315",
+      "publishedAt": "2026-12-02T00:00:00+11:00",
+      "firstSeen": "2026-12-03T05:20:46.353Z",
+      "lastSeen": "2026-12-03T05:20:46.353Z"
+    },
+    {
+      "id": "lnc-legales:62d9f037c3be1ca2",
+      "sourceId": "lnc-legales",
+      "kind": "consultation",
+      "title": "Chef de Projet SI Senior",
+      "summary": "Chef de Projet SI Senior Date et heure limite de remise des plis : 18/12/2026 12:00",
+      "buyer": "CCI - Chambre de commerce et d'industrie de Nouvelle-Calédonie",
+      "url": "https://legales.lnc.nc/annonce/cci-chambre-de-commerce-et-dindustrie-de-nouvelle-caledonie-02-12-2026-32314",
+      "publishedAt": "2026-12-02T00:00:00+11:00",
+      "deadline": "2026-12-18T12:00:00+11:00",
+      "firstSeen": "2026-12-03T05:20:46.353Z",
+      "lastSeen": "2026-12-03T05:20:46.353Z"
+    },
+    {
+      "id": "lnc-legales:a534137232ee0756",
+      "sourceId": "lnc-legales",
+      "kind": "consultation",
+      "title": "OBJET DU MARCHE : BTA familles WEA (Lébakic, Kuane, Fayseen) (FER - 2022)",
+      "summary": "OBJET DU MARCHE : BTA familles WEA (Lébakic, Kuane, Fayseen) (FER - 2022) La Mairie d'OUVEA in...",
+      "buyer": "Commune d'Ouvéa",
+      "url": "https://legales.lnc.nc/annonce/commune-douvea-02-12-2026-32313",
+      "publishedAt": "2026-12-02T00:00:00+11:00",
+      "firstSeen": "2026-12-03T05:20:46.353Z",
+      "lastSeen": "2026-12-03T05:20:46.353Z"
+    },
+    {
+      "id": "lnc-legales:fa665a9ea4a2154e",
+      "sourceId": "lnc-legales",
+      "kind": "consultation",
+      "title": "ELECTRIFICATION BTA DJEOUNI WAGUETA MEAOU SAOULO",
+      "summary": "ELECTRIFICATION BTA DJEOUNI WAGUETA MEAOU SAOULO Objet : Electrification Filaire (FER 2022) : BTA DJEOUNI - WAGUETA - MEAOU - SAOULO Date...",
+      "buyer": "Commune d'Ouvéa",
+      "url": "https://legales.lnc.nc/annonce/commune-douvea-02-12-2026-32312",
+      "publishedAt": "2026-12-02T00:00:00+11:00",
+      "firstSeen": "2026-12-03T05:20:46.353Z",
+      "lastSeen": "2026-12-03T05:20:46.353Z"
+    },
+    {
+      "id": "lnc-legales:6cfec2b2d84f0f64",
+      "sourceId": "lnc-legales",
+      "kind": "consultation",
+      "title": "MISE EN PLACE DE RÉGULATEURS SCOLAIRES",
+      "summary": "MISE EN PLACE DE RÉGULATEURS SCOLAIRES Le maire de la ville de Nouméa informe les personnes intéressées du lancement de l'appel d'offres concernant...",
+      "reference": "2026/85",
+      "buyer": "VILLE DE NOUMEA",
+      "url": "https://legales.lnc.nc/annonce/ville-de-noumea-02-12-2026-32311",
+      "publishedAt": "2026-12-02T00:00:00+11:00",
+      "firstSeen": "2026-12-03T05:20:46.353Z",
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "marches-publics-etat:g7h-3108242",
@@ -172,7 +343,7 @@
       "deadline": "2027-01-04T01:30:00+11:00",
       "lots": 2,
       "firstSeen": "2026-12-02T04:47:53.682Z",
-      "lastSeen": "2026-12-02T04:47:53.682Z"
+      "lastSeen": "2026-12-03T05:23:55.272Z"
     },
     {
       "id": "lnc-legales:53b4287c5cdcb424",
@@ -184,7 +355,7 @@
       "url": "https://legales.lnc.nc/annonce/ville-de-noumea-02-12-2026-32269",
       "publishedAt": "2026-12-02T00:00:00+11:00",
       "firstSeen": "2026-12-02T04:45:35.475Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "ifap:af72525fac0cb06d",
@@ -196,7 +367,7 @@
       "publishedAt": "2026-12-02T00:00:00+11:00",
       "deadline": "2027-01-28T00:00:00+11:00",
       "firstSeen": "2026-12-02T04:45:33.944Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z"
+      "lastSeen": "2026-12-03T05:20:45.214Z"
     },
     {
       "id": "marchespublics-nc:n2a-3593",
@@ -215,7 +386,7 @@
       "publishedAt": "2026-12-02T00:00:00+11:00",
       "deadline": "2026-12-29T15:00:00+11:00",
       "firstSeen": "2026-12-02T04:45:17.374Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:n2a-3596",
@@ -234,7 +405,7 @@
       "publishedAt": "2026-12-02T00:00:00+11:00",
       "deadline": "2026-12-29T15:00:00+11:00",
       "firstSeen": "2026-12-02T04:45:17.374Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:s3d-3592",
@@ -253,7 +424,7 @@
       "publishedAt": "2026-12-02T00:00:00+11:00",
       "deadline": "2026-12-22T15:30:00+11:00",
       "firstSeen": "2026-12-02T04:45:17.374Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:p2q-3597",
@@ -272,7 +443,7 @@
       "publishedAt": "2026-12-02T00:00:00+11:00",
       "deadline": "2026-12-18T12:00:00+11:00",
       "firstSeen": "2026-12-02T04:45:17.374Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "lexpol-marches:424e033c0907d6c8",
@@ -357,7 +528,7 @@
       "publishedAt": "2026-12-01T04:45:07.000Z",
       "deadline": "2026-12-15T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:816e9a02a3babb31",
@@ -372,7 +543,7 @@
       "publishedAt": "2026-12-01T04:45:07.000Z",
       "deadline": "2026-12-15T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:b6afa55c9e331fcb",
@@ -387,7 +558,7 @@
       "publishedAt": "2026-12-01T04:35:29.000Z",
       "deadline": "2026-12-15T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:cfbd2b3f2b82b938",
@@ -402,7 +573,7 @@
       "publishedAt": "2026-12-01T04:25:50.000Z",
       "deadline": "2026-12-15T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:fb0790575ffee5ce",
@@ -417,7 +588,7 @@
       "publishedAt": "2026-12-01T04:11:01.000Z",
       "deadline": "2026-12-15T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:491f1e695dd01bc3",
@@ -432,7 +603,7 @@
       "publishedAt": "2026-12-01T03:52:24.000Z",
       "deadline": "2027-01-10T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:e4797b007af4c658",
@@ -447,7 +618,7 @@
       "publishedAt": "2026-12-01T03:16:03.000Z",
       "deadline": "2027-01-10T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:9072a1f3a25bffb8",
@@ -462,7 +633,7 @@
       "publishedAt": "2026-12-01T02:33:20.000Z",
       "deadline": "2026-12-23T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "lnc-legales:41fbb1ba07933389",
@@ -474,7 +645,7 @@
       "url": "https://legales.lnc.nc/annonce/fonds-caledonien-de-lhabitat-01-12-2026-32229",
       "publishedAt": "2026-12-01T00:00:00+11:00",
       "firstSeen": "2026-12-01T07:06:05.872Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "fsh:a6454de97aa8ba8e",
@@ -489,7 +660,7 @@
         "appels offres"
       ],
       "firstSeen": "2026-11-29T21:51:36.269Z",
-      "lastSeen": "2026-12-02T04:45:30.486Z"
+      "lastSeen": "2026-12-03T05:20:39.028Z"
     },
     {
       "id": "lnc-legales:227402e6283ebd9d",
@@ -500,7 +671,7 @@
       "url": "https://legales.lnc.nc/annonce/gouvernement-de-la-nouvelle-caledonie-dapm-direction-des-achats-du-patrimoine-et-des-moyens-30-11-2026-32248",
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "firstSeen": "2026-12-01T07:06:05.872Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:a8fa674d9793ec9f",
@@ -511,7 +682,7 @@
       "url": "https://legales.lnc.nc/annonce/gouvernement-de-la-nouvelle-caledonie-dapm-direction-des-achats-du-patrimoine-et-des-moyens-30-11-2026-32247",
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "firstSeen": "2026-12-01T07:06:05.872Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:0a5078e428640df9",
@@ -522,7 +693,7 @@
       "url": "https://legales.lnc.nc/annonce/gouvernement-de-la-nouvelle-caledonie-dapm-direction-des-achats-du-patrimoine-et-des-moyens-30-11-2026-32246",
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "firstSeen": "2026-12-01T07:06:05.872Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:8b91cd6e68eca730",
@@ -533,7 +704,7 @@
       "url": "https://legales.lnc.nc/annonce/gouvernement-de-la-nouvelle-caledonie-dapm-direction-des-achats-du-patrimoine-et-des-moyens-30-11-2026-32245",
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "firstSeen": "2026-12-01T07:06:05.872Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:257926b6c2c181c1",
@@ -544,7 +715,7 @@
       "url": "https://legales.lnc.nc/annonce/gouvernement-de-la-nouvelle-caledonie-dapm-direction-des-achats-du-patrimoine-et-des-moyens-30-11-2026-32244",
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "firstSeen": "2026-12-01T07:06:05.872Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:4554e0c34be3af17",
@@ -555,7 +726,7 @@
       "url": "https://legales.lnc.nc/annonce/gouvernement-de-la-nouvelle-caledonie-dapm-direction-des-achats-du-patrimoine-et-des-moyens-30-11-2026-32243",
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "firstSeen": "2026-12-01T07:06:05.872Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:c6a7113876ea7268",
@@ -567,7 +738,7 @@
       "url": "https://legales.lnc.nc/annonce/fonds-caledonien-de-lhabitat-30-11-2026-32208",
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "firstSeen": "2026-11-30T15:51:29.721Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:e37fb5609a1e16f3",
@@ -579,7 +750,7 @@
       "url": "https://legales.lnc.nc/annonce/ville-de-boulouparis-30-11-2026-32207",
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "firstSeen": "2026-11-30T15:51:29.721Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "marchespublics-nc:h5j-3576",
@@ -598,7 +769,7 @@
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "deadline": "2027-01-11T11:00:00+11:00",
       "firstSeen": "2026-11-30T03:34:18.684Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:h5j-3577",
@@ -617,7 +788,7 @@
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "deadline": "2027-01-11T11:00:00+11:00",
       "firstSeen": "2026-11-30T03:34:18.684Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:h5j-3578",
@@ -636,7 +807,7 @@
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "deadline": "2027-01-11T11:00:00+11:00",
       "firstSeen": "2026-11-30T03:34:18.684Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:h5j-3579",
@@ -655,7 +826,7 @@
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "deadline": "2027-01-11T11:00:00+11:00",
       "firstSeen": "2026-11-30T03:34:18.684Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:h5j-3580",
@@ -674,7 +845,7 @@
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "deadline": "2027-01-11T11:00:00+11:00",
       "firstSeen": "2026-11-30T03:34:18.684Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:h5j-3581",
@@ -693,7 +864,7 @@
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "deadline": "2027-01-11T11:00:00+11:00",
       "firstSeen": "2026-11-30T03:34:18.684Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:e6t-3585",
@@ -712,7 +883,7 @@
       "publishedAt": "2026-11-30T00:00:00+11:00",
       "deadline": "2026-12-31T14:00:00+11:00",
       "firstSeen": "2026-11-29T21:51:22.788Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "lexpol-marches:6dce08ec3e04846a",
@@ -748,7 +919,7 @@
       "url": "https://legales.lnc.nc/annonce/sarl-koumac-supermarket-28-11-2026-32187",
       "publishedAt": "2026-11-28T00:00:00+11:00",
       "firstSeen": "2026-11-30T15:51:29.721Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lexpol-marches:e9262719e5336cd2",
@@ -823,7 +994,7 @@
       "publishedAt": "2026-11-27T02:55:22.000Z",
       "deadline": "2026-12-11T12:00:00.000Z",
       "firstSeen": "2026-11-27T05:14:08.216Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:507bafe76ed170eb",
@@ -838,7 +1009,7 @@
       "publishedAt": "2026-11-27T02:22:49.000Z",
       "deadline": "2026-12-13T12:00:00.000Z",
       "firstSeen": "2026-11-27T05:14:08.216Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "province-nord:92942d798230d66b",
@@ -853,7 +1024,7 @@
       "publishedAt": "2026-11-27T13:00:00+11:00",
       "deadline": "2026-12-18T11:00:00+11:00",
       "firstSeen": "2026-11-27T05:12:46.958Z",
-      "lastSeen": "2026-12-02T04:46:17.348Z"
+      "lastSeen": "2026-12-03T05:21:31.995Z"
     },
     {
       "id": "lnc-legales:049d87feca550eff",
@@ -865,7 +1036,7 @@
       "url": "https://legales.lnc.nc/annonce/commune-de-kone-27-11-2026-32206",
       "publishedAt": "2026-11-27T00:00:00+11:00",
       "firstSeen": "2026-11-30T15:51:29.721Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:44791fd896de9bb1",
@@ -877,7 +1048,7 @@
       "url": "https://legales.lnc.nc/annonce/commune-de-kone-27-11-2026-32205",
       "publishedAt": "2026-11-27T00:00:00+11:00",
       "firstSeen": "2026-11-30T15:51:29.721Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:599d3d7262ea386a",
@@ -889,7 +1060,7 @@
       "url": "https://legales.lnc.nc/annonce/cci-chambre-de-commerce-et-dindustrie-de-nouvelle-caledonie-27-11-2026-32204",
       "publishedAt": "2026-11-27T00:00:00+11:00",
       "firstSeen": "2026-11-30T15:51:29.721Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:1f214fc4b20c8c97",
@@ -901,7 +1072,7 @@
       "url": "https://legales.lnc.nc/annonce/gouvernement-de-la-nouvelle-caledonie-vice-rectorat-de-la-nouvelle-caledonie-27-11-2026-32203",
       "publishedAt": "2026-11-27T00:00:00+11:00",
       "firstSeen": "2026-11-30T15:51:29.721Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "marchespublics-nc:p2q-3587",
@@ -920,7 +1091,7 @@
       "publishedAt": "2026-11-27T00:00:00+11:00",
       "deadline": "2026-12-18T12:00:00+11:00",
       "firstSeen": "2026-11-27T15:21:57.841Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:h5j-3575",
@@ -940,7 +1111,7 @@
       "deadline": "2026-12-15T11:00:00+11:00",
       "lots": 2,
       "firstSeen": "2026-11-27T05:11:39.391Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "lexpol-marches:b50807f2e86eaa11",
@@ -1029,11 +1200,11 @@
       "sourceId": "sic",
       "kind": "annonce",
       "title": "A remettre avant le mardi 22 décembre 2026 à 15h00 Travaux de terrassements, soutènements et aménagements extérieurs – RESIDENCE SIC – LOTISSEMENT SECAL (VILLAS 14 & 15) – Commune de Koumac Koumac",
-      "summary": "A remettre avant le mardi 22 décembre 2026 à 15h00 Travaux de terrassements, soutènements et aménagements extérieurs – RESIDENCE SIC – LOTISSEMENT SECAL (VILLAS 14 & 15) – Commune de Koumac Koumac A remettre avant le Jeudi 17 décembre 2026 à 15h00 MISSION DE MAITRISE D’ŒUVRE POUR La RÉFECTION des FAÇADES DOUBLE-PEAU de la RÉSIDENCE UNIVERSITAIRE DE NOUVILLE (UNC 500) Nouméa",
+      "summary": "A remettre avant le mardi 22 décembre 2026 à 15h00 Travaux de terrassements, soutènements et aménagements extérieurs – RESIDENCE SIC – LOTISSEMENT SECAL (VILLAS 14 & 15) – Commune de Koumac Koumac A remettre avant le le mardi 12 janvier 2027 à 15h00 MISSION DE MAITRISE D’ŒUVRE POUR La RÉFECTION des FAÇADES DOUBLE-PEAU de la RÉSIDENCE UNIVERSITAIRE DE NOUVILLE (UNC 500) Nouméa",
       "url": "https://www.sic.nc/appelsdoffre/travaux-de-terrassements-soutenements-et-amenagements-exterieurs-residence-sic-lotissement-secal-villas-14-15-commune-de-koumac/",
       "deadline": "2026-12-22T15:00:00+11:00",
       "firstSeen": "2026-11-26T02:57:35.161Z",
-      "lastSeen": "2026-12-02T04:46:56.541Z"
+      "lastSeen": "2026-12-03T05:22:11.169Z"
     },
     {
       "id": "cps-appels-offres:8600b5934de7a898",
@@ -1048,7 +1219,7 @@
       "publishedAt": "2026-11-26T00:09:41.000Z",
       "deadline": "2026-12-17T12:00:00.000Z",
       "firstSeen": "2026-11-26T02:59:21.002Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "lnc-legales:ce61729b0399ce7a",
@@ -1061,7 +1232,7 @@
       "url": "https://legales.lnc.nc/annonce/province-nord-daf-direction-de-lamenagement-et-du-foncier-26-11-2026-32173",
       "publishedAt": "2026-11-26T00:00:00+11:00",
       "firstSeen": "2026-11-27T05:12:04.835Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:ea8e002e5ad83df8",
@@ -1073,7 +1244,7 @@
       "url": "https://legales.lnc.nc/annonce/societe-immobiliere-de-nouvelle-caledonie-sic-26-11-2026-32172",
       "publishedAt": "2026-11-26T00:00:00+11:00",
       "firstSeen": "2026-11-27T05:12:04.835Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:7bcad0efd96b1a24",
@@ -1085,7 +1256,7 @@
       "url": "https://legales.lnc.nc/annonce/ville-de-noumea-26-11-2026-32171",
       "publishedAt": "2026-11-26T00:00:00+11:00",
       "firstSeen": "2026-11-27T05:12:04.835Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "lnc-legales:87eb46124fe8ba14",
@@ -1097,7 +1268,7 @@
       "url": "https://legales.lnc.nc/annonce/societe-immobiliere-de-nouvelle-caledonie-26-11-2026-32128",
       "publishedAt": "2026-11-26T00:00:00+11:00",
       "firstSeen": "2026-11-26T12:54:42.806Z",
-      "lastSeen": "2026-12-02T04:45:35.475Z"
+      "lastSeen": "2026-12-03T05:20:46.353Z"
     },
     {
       "id": "haut-commissariat-nc:5c9238d97d0f1150",
@@ -1108,7 +1279,7 @@
       "url": "https://www.nouvelle-caledonie.gouv.fr/Publications/Marches-publics/Avis-d-appel-public-a-concurrence-complementaire-Centre-de-detention-de-Kone",
       "publishedAt": "2026-11-26T00:00:00+11:00",
       "firstSeen": "2026-11-26T02:56:11.384Z",
-      "lastSeen": "2026-12-02T04:45:32.182Z"
+      "lastSeen": "2026-12-03T05:20:40.548Z"
     },
     {
       "id": "marchespublics-nc:s3d-3544",
@@ -1128,7 +1299,7 @@
       "deadline": "2026-12-10T15:30:00+11:00",
       "lots": 4,
       "firstSeen": "2026-11-26T02:55:51.738Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "lexpol-marches:0326d919b1f01f68",
@@ -1225,7 +1396,7 @@
       "publishedAt": "2026-11-25T00:00:00+11:00",
       "deadline": "2027-01-13T11:00:00+11:00",
       "firstSeen": "2026-11-25T04:46:49.097Z",
-      "lastSeen": "2026-12-02T04:46:17.348Z"
+      "lastSeen": "2026-12-03T05:21:31.995Z"
     },
     {
       "id": "province-sud-avis:52b5be86c37e7441",
@@ -1237,7 +1408,7 @@
       "publishedAt": "2026-11-25T00:00:00+11:00",
       "deadline": "2026-12-14T00:00:00+11:00",
       "firstSeen": "2026-11-25T02:27:15.392Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z"
+      "lastSeen": "2026-12-03T05:21:35.192Z"
     },
     {
       "id": "province-nord:19c88c53bbb543e5",
@@ -1252,7 +1423,7 @@
       "publishedAt": "2026-11-25T00:00:00+11:00",
       "deadline": "2026-12-23T12:00:00+11:00",
       "firstSeen": "2026-11-25T02:27:12.310Z",
-      "lastSeen": "2026-12-02T04:46:17.348Z"
+      "lastSeen": "2026-12-03T05:21:31.995Z"
     },
     {
       "id": "lnc-legales:a6238cd453be59d0",
@@ -1284,7 +1455,7 @@
       "publishedAt": "2026-11-25T00:00:00+11:00",
       "deadline": "2026-12-14T15:30:00+11:00",
       "firstSeen": "2026-11-24T21:57:56.850Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "lexpol-marches:94810a0ba9ad6717",
@@ -1322,7 +1493,7 @@
       "publishedAt": "2026-11-23T21:19:01.000Z",
       "deadline": "2026-12-03T12:00:00.000Z",
       "firstSeen": "2026-11-24T05:25:31.035Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "lnc-legales:36a8d415fb24f7af",
@@ -1385,7 +1556,7 @@
       "publishedAt": "2026-11-24T00:00:00+11:00",
       "deadline": "2026-12-18T00:00:00+11:00",
       "firstSeen": "2026-11-24T05:24:21.341Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z"
+      "lastSeen": "2026-12-03T05:21:35.192Z"
     },
     {
       "id": "lnc-legales:e3ec8cf798e135df",
@@ -1416,7 +1587,7 @@
       "publishedAt": "2026-11-24T00:00:00+11:00",
       "deadline": "2026-12-23T11:00:00+11:00",
       "firstSeen": "2026-11-24T05:23:08.124Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:f4g-3567",
@@ -1436,7 +1607,7 @@
       "deadline": "2026-12-18T15:30:00+11:00",
       "lots": 2,
       "firstSeen": "2026-11-24T05:23:08.124Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "province-nord:5e9dcce302158860",
@@ -1451,7 +1622,7 @@
       "publishedAt": "2026-11-23T08:00:00+11:00",
       "deadline": "2026-12-14T15:00:00+11:00",
       "firstSeen": "2026-11-22T23:42:07.842Z",
-      "lastSeen": "2026-12-02T04:46:17.348Z"
+      "lastSeen": "2026-12-03T05:21:31.995Z"
     },
     {
       "id": "lnc-legales:00c4393185e9ad27",
@@ -1576,7 +1747,7 @@
       "publishedAt": "2026-11-23T00:00:00+11:00",
       "deadline": "2026-12-18T00:00:00+11:00",
       "firstSeen": "2026-11-23T07:55:19.398Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z"
+      "lastSeen": "2026-12-03T05:20:45.214Z"
     },
     {
       "id": "ifap:d8fbe2e5c7180e2a",
@@ -1588,7 +1759,7 @@
       "publishedAt": "2026-11-23T00:00:00+11:00",
       "deadline": "2026-12-21T00:00:00+11:00",
       "firstSeen": "2026-11-23T07:55:19.398Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z"
+      "lastSeen": "2026-12-03T05:20:45.214Z"
     },
     {
       "id": "marchespublics-nc:f6m-3566",
@@ -1607,7 +1778,7 @@
       "publishedAt": "2026-11-23T00:00:00+11:00",
       "deadline": "2026-12-18T16:00:00+11:00",
       "firstSeen": "2026-11-23T07:54:50.395Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:h5j-3569",
@@ -1626,7 +1797,7 @@
       "publishedAt": "2026-11-23T00:00:00+11:00",
       "deadline": "2026-12-07T15:00:00+11:00",
       "firstSeen": "2026-11-23T07:54:50.395Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "lnc-legales:04e88c4077d661cf",
@@ -1693,7 +1864,7 @@
       "publishedAt": "2026-11-23T00:00:00+11:00",
       "deadline": "2026-12-21T12:00:00+11:00",
       "firstSeen": "2026-11-22T23:40:43.252Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:f4g-3563",
@@ -1712,7 +1883,7 @@
       "publishedAt": "2026-11-23T00:00:00+11:00",
       "deadline": "2026-12-14T15:30:00+11:00",
       "firstSeen": "2026-11-22T23:40:43.252Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "lnc-legales:7a1c9a77d8515503",
@@ -1762,12 +1933,27 @@
       "id": "sic:b5a73b35b8672f28",
       "sourceId": "sic",
       "kind": "annonce",
-      "title": "A remettre avant le Jeudi 17 décembre 2026 à 15h00 MISSION DE MAITRISE D’ŒUVRE POUR La RÉFECTION des FAÇADES DOUBLE-PEAU de la RÉSIDENCE UNIVERSITAIRE DE NOUVILLE (UNC 500) Nouméa",
+      "title": "A remettre avant le le mardi 12 janvier 2027 à 15h00 MISSION DE MAITRISE D’ŒUVRE POUR La RÉFECTION des FAÇADES DOUBLE-PEAU de la RÉSIDENCE UNIVERSITAIRE DE NOUVILLE (UNC 500) Nouméa",
       "url": "https://www.sic.nc/appelsdoffre/mission-de-maitrise-doeuvre-pour-la-refection-des-facades-double-peau-de-la-residence-universitaire-de-nouville-unc-500/",
-      "deadline": "2026-12-17T15:00:00+11:00",
+      "deadline": "2027-01-12T15:00:00+11:00",
       "firstSeen": "2026-11-20T08:44:14.322Z",
-      "lastSeen": "2026-12-02T04:46:56.541Z",
-      "summary": "A remettre avant le mardi 22 décembre 2026 à 15h00 Travaux de terrassements, soutènements et aménagements extérieurs – RESIDENCE SIC – LOTISSEMENT SECAL (VILLAS 14 & 15) – Commune de Koumac Koumac A remettre avant le Jeudi 17 décembre 2026 à 15h00 MISSION DE MAITRISE D’ŒUVRE POUR La RÉFECTION des FAÇADES DOUBLE-PEAU de la RÉSIDENCE UNIVERSITAIRE DE NOUVILLE (UNC 500) Nouméa"
+      "lastSeen": "2026-12-03T05:22:11.169Z",
+      "summary": "A remettre avant le mardi 22 décembre 2026 à 15h00 Travaux de terrassements, soutènements et aménagements extérieurs – RESIDENCE SIC – LOTISSEMENT SECAL (VILLAS 14 & 15) – Commune de Koumac Koumac A remettre avant le le mardi 12 janvier 2027 à 15h00 MISSION DE MAITRISE D’ŒUVRE POUR La RÉFECTION des FAÇADES DOUBLE-PEAU de la RÉSIDENCE UNIVERSITAIRE DE NOUVILLE (UNC 500) Nouméa",
+      "updatedAt": "2026-12-03T05:22:11.169Z",
+      "history": [
+        {
+          "at": "2026-12-03T05:22:11.169Z",
+          "field": "deadline",
+          "from": "2026-12-17T15:00:00+11:00",
+          "to": "2027-01-12T15:00:00+11:00"
+        },
+        {
+          "at": "2026-12-03T05:22:11.169Z",
+          "field": "title",
+          "from": "A remettre avant le Jeudi 17 décembre 2026 à 15h00 MISSION DE MAITRISE D’ŒUVRE POUR La RÉFECTION des FAÇADES DOUBLE-PEAU de la RÉSIDENCE UNIVERSITAIRE DE NOUVILLE (UNC 500) Nouméa",
+          "to": "A remettre avant le le mardi 12 janvier 2027 à 15h00 MISSION DE MAITRISE D’ŒUVRE POUR La RÉFECTION des FAÇADES DOUBLE-PEAU de la RÉSIDENCE UNIVERSITAIRE DE NOUVILLE (UNC 500) Nouméa"
+        }
+      ]
     },
     {
       "id": "lexpol-marches:d2b26a5898aad618",
@@ -1842,7 +2028,7 @@
       "publishedAt": "2026-11-20T00:43:32.000Z",
       "deadline": "2026-11-29T12:00:00.000Z",
       "firstSeen": "2026-11-20T00:47:22.281Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "province-sud-appels-a-projets:c812e135be24a1bd",
@@ -1855,7 +2041,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-11-20T00:45:02.117Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z"
+      "lastSeen": "2026-12-03T05:21:33.646Z"
     },
     {
       "id": "province-sud-appels-a-projets:aecf4d9d794c0523",
@@ -1868,7 +2054,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-11-20T00:45:02.117Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z"
+      "lastSeen": "2026-12-03T05:21:33.646Z"
     },
     {
       "id": "wallis-futuna:44632727c60b6a09",
@@ -1924,7 +2110,7 @@
       "publishedAt": "2026-11-20T00:00:00+11:00",
       "deadline": "2026-11-26T11:30:00+11:00",
       "firstSeen": "2026-11-20T17:57:19.100Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z"
+      "lastSeen": "2026-12-03T05:23:31.299Z"
     },
     {
       "id": "wallis-futuna:324544a3f03736b2",
@@ -1937,7 +2123,7 @@
       "publishedAt": "2026-11-20T00:00:00+11:00",
       "deadline": "2026-11-26T11:30:00+11:00",
       "firstSeen": "2026-11-20T17:57:19.100Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z"
+      "lastSeen": "2026-12-03T05:23:31.299Z"
     },
     {
       "id": "lnc-legales:7d09acf47bb0cebd",
@@ -2011,7 +2197,7 @@
       "publishedAt": "2026-11-19T03:36:47.000Z",
       "deadline": "2026-12-07T12:00:00.000Z",
       "firstSeen": "2026-11-19T07:42:38.200Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "lnc-legales:af0fb3ec06692db3",
@@ -2068,7 +2254,7 @@
       "deadline": "2026-12-22T01:30:00+11:00",
       "lots": 7,
       "firstSeen": "2026-11-19T07:42:32.320Z",
-      "lastSeen": "2026-12-02T04:47:53.682Z"
+      "lastSeen": "2026-12-03T05:23:55.272Z"
     },
     {
       "id": "marches-publics-etat:g7h-3107212",
@@ -2086,7 +2272,9 @@
       "publishedAt": "2026-11-19T00:00:00+11:00",
       "deadline": "2026-12-03T02:00:00+11:00",
       "firstSeen": "2026-11-19T07:42:32.320Z",
-      "lastSeen": "2026-12-02T04:47:53.682Z"
+      "lastSeen": "2026-12-02T04:47:53.682Z",
+      "gone": true,
+      "goneAt": "2026-12-03T05:23:55.272Z"
     },
     {
       "id": "marchespublics-nc:u9p-3557",
@@ -2105,7 +2293,7 @@
       "publishedAt": "2026-11-19T00:00:00+11:00",
       "deadline": "2026-12-11T16:00:00+11:00",
       "firstSeen": "2026-11-19T07:40:29.266Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "lnc-legales:f9397a0f9a7b097d",
@@ -2213,7 +2401,7 @@
       "publishedAt": "2026-11-17T22:23:45.000Z",
       "deadline": "2026-12-01T12:00:00.000Z",
       "firstSeen": "2026-11-18T00:21:58.637Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "province-sud-avis:7c8f367f521f5cf9",
@@ -2223,7 +2411,7 @@
       "url": "https://www.province-sud.nc/aops/aa/daem-202610/",
       "publishedAt": "2026-11-18T00:00:00+11:00",
       "firstSeen": "2026-11-23T07:56:04.421Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z"
+      "lastSeen": "2026-12-03T05:21:35.192Z"
     },
     {
       "id": "lnc-legales:4d9584b12110de38",
@@ -2414,7 +2602,7 @@
         "appels offres"
       ],
       "firstSeen": "2026-11-16T23:56:15.726Z",
-      "lastSeen": "2026-12-02T04:45:30.486Z"
+      "lastSeen": "2026-12-03T05:20:39.028Z"
     },
     {
       "id": "marches-publics-etat:g7h-3106372",
@@ -2432,7 +2620,7 @@
       "publishedAt": "2026-11-17T00:00:00+11:00",
       "deadline": "2026-12-09T16:00:00+11:00",
       "firstSeen": "2026-11-18T00:21:52.708Z",
-      "lastSeen": "2026-12-02T04:47:53.682Z",
+      "lastSeen": "2026-12-03T05:23:55.272Z",
       "updatedAt": "2026-11-30T03:37:03.010Z",
       "history": [
         {
@@ -2464,7 +2652,7 @@
       "url": "https://www.nouvelle-caledonie.gouv.fr/Publications/Marches-publics/Avis-d-appel-public-a-concurrence-Centre-Detention-de-Kone",
       "publishedAt": "2026-11-17T00:00:00+11:00",
       "firstSeen": "2026-11-17T06:10:48.735Z",
-      "lastSeen": "2026-12-02T04:45:32.182Z"
+      "lastSeen": "2026-12-03T05:20:40.548Z"
     },
     {
       "id": "haut-commissariat-nc:8c8c283cab997a89",
@@ -2476,7 +2664,7 @@
       "url": "https://www.nouvelle-caledonie.gouv.fr/Publications/Marches-publics/Avis-d-appel-a-la-concurrence-n-2026-DTPN988-Automobiles",
       "publishedAt": "2026-11-17T00:00:00+11:00",
       "firstSeen": "2026-11-17T06:10:48.735Z",
-      "lastSeen": "2026-12-02T04:45:32.182Z"
+      "lastSeen": "2026-12-03T05:20:40.548Z"
     },
     {
       "id": "marches-publics-etat:g7h-3105517",
@@ -2552,7 +2740,7 @@
       "publishedAt": "2026-11-17T00:00:00+11:00",
       "deadline": "2026-12-16T15:30:00+11:00",
       "firstSeen": "2026-11-16T23:55:59.967Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:f4g-3555",
@@ -2588,7 +2776,7 @@
       "publishedAt": "2026-11-16T11:00:00+11:00",
       "deadline": "2026-12-21T11:00:00+11:00",
       "firstSeen": "2026-11-16T04:10:34.753Z",
-      "lastSeen": "2026-12-02T04:46:17.348Z",
+      "lastSeen": "2026-12-03T05:21:31.995Z",
       "updatedAt": "2026-11-19T07:41:28.485Z",
       "history": [
         {
@@ -2677,7 +2865,7 @@
       "publishedAt": "2026-11-16T00:00:00+11:00",
       "deadline": "2026-12-11T00:00:00+11:00",
       "firstSeen": "2026-11-16T04:10:34.753Z",
-      "lastSeen": "2026-12-02T04:46:17.348Z"
+      "lastSeen": "2026-12-03T05:21:31.995Z"
     },
     {
       "id": "lnc-legales:456f906773bf472f",
@@ -2733,7 +2921,7 @@
       "publishedAt": "2026-11-16T00:00:00+11:00",
       "deadline": "2026-12-15T15:30:00+11:00",
       "firstSeen": "2026-11-16T04:09:21.843Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "lexpol-marches:ea68a6b6626abf33",
@@ -2994,7 +3182,7 @@
       "publishedAt": "2026-11-13T00:00:00+11:00",
       "deadline": "2026-12-07T15:00:00+11:00",
       "firstSeen": "2026-11-13T11:46:20.594Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:f4g-3552",
@@ -3034,7 +3222,7 @@
       "publishedAt": "2026-11-13T00:00:00+11:00",
       "deadline": "2026-12-10T15:00:00+11:00",
       "firstSeen": "2026-11-13T02:28:55.319Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z",
+      "lastSeen": "2026-12-03T05:20:25.183Z",
       "updatedAt": "2026-11-25T00:55:02.860Z",
       "history": [
         {
@@ -3273,7 +3461,7 @@
       "publishedAt": "2026-11-12T00:00:00+11:00",
       "deadline": "2026-12-07T11:00:00+11:00",
       "firstSeen": "2026-11-11T23:55:17.000Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "province-sud-avis:ac066019726be0fc",
@@ -3285,7 +3473,7 @@
       "publishedAt": "2026-11-12T00:00:00+11:00",
       "deadline": "2026-12-04T00:00:00+11:00",
       "firstSeen": "2026-11-11T17:38:26.235Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z"
+      "lastSeen": "2026-12-03T05:21:35.192Z"
     },
     {
       "id": "marchespublics-nc:f4g-3543",
@@ -3305,7 +3493,7 @@
       "deadline": "2026-12-04T16:00:00+11:00",
       "lots": 9,
       "firstSeen": "2026-11-11T17:37:20.590Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "lexpol-marches:7a7835e2e4b98dcf",
@@ -3378,7 +3566,7 @@
       "publishedAt": "2026-11-10T15:30:00+11:00",
       "deadline": "2026-12-10T15:30:00+11:00",
       "firstSeen": "2026-11-10T12:01:00.481Z",
-      "lastSeen": "2026-12-02T04:46:17.348Z",
+      "lastSeen": "2026-12-03T05:21:31.995Z",
       "updatedAt": "2026-11-22T23:42:07.842Z",
       "history": [
         {
@@ -3436,7 +3624,7 @@
       "publishedAt": "2026-11-10T00:35:16.000Z",
       "deadline": "2026-12-01T12:00:00.000Z",
       "firstSeen": "2026-11-10T03:57:42.830Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:d59f53b49eb73e46",
@@ -3451,7 +3639,7 @@
       "publishedAt": "2026-11-10T00:21:01.000Z",
       "deadline": "2026-11-22T12:00:00.000Z",
       "firstSeen": "2026-11-10T03:57:42.830Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "lnc-legales:6f8c39ef92bf6a70",
@@ -3567,7 +3755,7 @@
       "publishedAt": "2026-11-10T00:00:00+11:00",
       "deadline": "2027-01-04T15:00:00+11:00",
       "firstSeen": "2026-11-10T11:59:56.198Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:f4g-3545",
@@ -3586,7 +3774,7 @@
       "publishedAt": "2026-11-10T00:00:00+11:00",
       "deadline": "2026-12-04T16:00:00+11:00",
       "firstSeen": "2026-11-10T11:59:56.198Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:h5j-3547",
@@ -3605,7 +3793,7 @@
       "publishedAt": "2026-11-10T00:00:00+11:00",
       "deadline": "2026-12-07T11:00:00+11:00",
       "firstSeen": "2026-11-10T11:59:56.198Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z",
+      "lastSeen": "2026-12-03T05:20:25.183Z",
       "updatedAt": "2026-11-26T12:54:20.467Z",
       "history": [
         {
@@ -3629,7 +3817,7 @@
       "publishedAt": "2026-11-10T00:00:00+11:00",
       "deadline": "2026-12-28T10:00:00+11:00",
       "firstSeen": "2026-10-20T21:37:01.801Z",
-      "lastSeen": "2026-12-02T04:46:17.348Z",
+      "lastSeen": "2026-12-03T05:21:31.995Z",
       "updatedAt": "2026-11-23T07:56:01.447Z",
       "history": [
         {
@@ -3795,7 +3983,7 @@
       "publishedAt": "2026-11-09T00:00:00+11:00",
       "deadline": "2026-12-16T11:30:00+11:00",
       "firstSeen": "2026-11-08T21:34:29.358Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z"
+      "lastSeen": "2026-12-03T05:23:31.299Z"
     },
     {
       "id": "marchespublics-nc:s3d-3534",
@@ -3895,7 +4083,7 @@
       "publishedAt": "2026-11-06T05:06:20.000Z",
       "deadline": "2026-11-22T12:00:00.000Z",
       "firstSeen": "2026-11-06T13:36:05.237Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:9bb1e87e917661dd",
@@ -3910,7 +4098,7 @@
       "publishedAt": "2026-11-06T04:49:42.000Z",
       "deadline": "2026-11-16T12:00:00.000Z",
       "firstSeen": "2026-11-06T13:36:05.237Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:81d02b78faf1cd01",
@@ -3925,7 +4113,7 @@
       "publishedAt": "2026-11-06T04:38:12.000Z",
       "deadline": "2026-11-25T12:00:00.000Z",
       "firstSeen": "2026-11-06T13:36:05.237Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "lexpol-marches:a81f8d8b09f5d85e",
@@ -4147,7 +4335,7 @@
       "deadline": "2026-12-07T12:00:00+11:00",
       "lots": 2,
       "firstSeen": "2026-11-06T13:35:57.394Z",
-      "lastSeen": "2026-12-02T04:47:53.682Z"
+      "lastSeen": "2026-12-03T05:23:55.272Z"
     },
     {
       "id": "marchespublics-nc:m8b-3539",
@@ -4164,9 +4352,18 @@
       "procedureCode": "SIMP",
       "url": "https://portail.marchespublics.nc/entreprise/consultation/3539?orgAcronyme=m8b",
       "publishedAt": "2026-11-06T00:00:00+11:00",
-      "deadline": "2026-12-10T16:00:00+11:00",
+      "deadline": "2026-12-22T10:00:00+11:00",
       "firstSeen": "2026-11-06T13:33:10.137Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z",
+      "updatedAt": "2026-12-03T05:20:25.183Z",
+      "history": [
+        {
+          "at": "2026-12-03T05:20:25.183Z",
+          "field": "deadline",
+          "from": "2026-12-10T16:00:00+11:00",
+          "to": "2026-12-22T10:00:00+11:00"
+        }
+      ]
     },
     {
       "id": "marches-publics-etat:g6l-3098982",
@@ -4184,7 +4381,7 @@
       "publishedAt": "2026-11-06T00:00:00+11:00",
       "deadline": "2026-12-16T00:30:00+11:00",
       "firstSeen": "2026-11-06T04:35:27.878Z",
-      "lastSeen": "2026-12-02T04:47:53.682Z"
+      "lastSeen": "2026-12-03T05:23:55.272Z"
     },
     {
       "id": "marchespublics-nc:h5j-3532",
@@ -4285,7 +4482,7 @@
       "publishedAt": "2026-11-05T02:21:05.000Z",
       "deadline": "2026-11-19T12:00:00.000Z",
       "firstSeen": "2026-11-05T04:42:07.165Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "province-nord:4cea6594a9068913",
@@ -4447,7 +4644,7 @@
       "publishedAt": "2026-11-04T08:52:53.000Z",
       "deadline": "2026-11-18T12:00:00.000Z",
       "firstSeen": "2026-11-04T13:38:03.874Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "lexpol-marches:ec1fa71d8077de1c",
@@ -4701,7 +4898,7 @@
       "publishedAt": "2026-11-04T00:00:00+11:00",
       "deadline": "2026-12-16T11:30:00+11:00",
       "firstSeen": "2026-11-04T04:18:43.302Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z"
+      "lastSeen": "2026-12-03T05:23:31.299Z"
     },
     {
       "id": "marchespublics-nc:b7k-3529",
@@ -4729,7 +4926,9 @@
           "from": "2026-11-30T15:00:00+11:00",
           "to": "2026-12-03T15:00:00+11:00"
         }
-      ]
+      ],
+      "gone": true,
+      "goneAt": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "lnc-legales:2235ecba5f584508",
@@ -4919,7 +5118,7 @@
       "deadline": "2026-12-16T00:30:00+11:00",
       "lots": 13,
       "firstSeen": "2026-11-03T17:30:42.697Z",
-      "lastSeen": "2026-12-02T04:47:53.682Z"
+      "lastSeen": "2026-12-03T05:23:55.272Z"
     },
     {
       "id": "wallis-futuna:bbd8052440430087",
@@ -4932,7 +5131,7 @@
       "publishedAt": "2026-11-03T00:00:00+11:00",
       "deadline": "2026-12-04T11:30:00+11:00",
       "firstSeen": "2026-11-03T09:01:58.780Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z"
+      "lastSeen": "2026-12-03T05:23:31.299Z"
     },
     {
       "id": "lnc-legales:9f81abd8d57f2664",
@@ -5135,7 +5334,9 @@
       "publishedAt": "2026-11-02T00:00:00+11:00",
       "deadline": "2026-12-03T15:30:00+11:00",
       "firstSeen": "2026-11-02T08:42:04.727Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-02T04:45:17.374Z",
+      "gone": true,
+      "goneAt": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:s3d-3530",
@@ -5155,7 +5356,7 @@
       "deadline": "2026-12-15T15:30:00+11:00",
       "lots": 7,
       "firstSeen": "2026-11-02T08:42:04.727Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z",
+      "lastSeen": "2026-12-03T05:20:25.183Z",
       "updatedAt": "2026-12-02T04:45:17.374Z",
       "history": [
         {
@@ -5182,7 +5383,7 @@
       "publishedAt": "2026-11-02T00:00:00+11:00",
       "deadline": "2027-01-26T00:30:00+11:00",
       "firstSeen": "2026-11-02T01:13:36.742Z",
-      "lastSeen": "2026-12-02T04:47:53.682Z",
+      "lastSeen": "2026-12-03T05:23:55.272Z",
       "updatedAt": "2026-11-23T07:57:14.433Z",
       "history": [
         {
@@ -5223,7 +5424,7 @@
       "publishedAt": "2026-11-02T00:00:00+11:00",
       "deadline": "2026-12-15T15:30:00+11:00",
       "firstSeen": "2026-11-02T01:10:06.459Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "cps-appels-offres:aa9835cb889b2301",
@@ -5238,7 +5439,7 @@
       "publishedAt": "2026-10-30T03:23:39.000Z",
       "deadline": "2026-12-13T12:00:00.000Z",
       "firstSeen": "2026-10-30T08:00:24.640Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:a48c1c53bc3c429c",
@@ -5253,7 +5454,7 @@
       "publishedAt": "2026-10-29T22:16:18.000Z",
       "deadline": "2026-11-29T12:00:00.000Z",
       "firstSeen": "2026-10-30T01:32:14.026Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "marchespublics-nc:y6u-3523",
@@ -5426,7 +5627,7 @@
       "publishedAt": "2026-10-29T00:00:00+11:00",
       "deadline": "2026-12-04T11:00:00+11:00",
       "firstSeen": "2026-10-29T01:31:34.631Z",
-      "lastSeen": "2026-12-02T04:47:53.682Z",
+      "lastSeen": "2026-12-03T05:23:55.272Z",
       "updatedAt": "2026-11-24T05:25:25.374Z",
       "history": [
         {
@@ -5506,7 +5707,7 @@
       "publishedAt": "2026-10-29T00:00:00+11:00",
       "deadline": "2026-11-30T11:30:00+11:00",
       "firstSeen": "2026-10-28T20:45:59.607Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z"
+      "lastSeen": "2026-12-03T05:23:31.299Z"
     },
     {
       "id": "cps-appels-offres:5d422038263b1bbb",
@@ -5521,7 +5722,7 @@
       "publishedAt": "2026-10-28T03:38:58.000Z",
       "deadline": "2026-11-11T12:00:00.000Z",
       "firstSeen": "2026-10-28T07:51:57.728Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "province-sud-appels-a-projets:e95a7eda298e24fa",
@@ -5534,7 +5735,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-28T00:52:49.470Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z"
+      "lastSeen": "2026-12-03T05:21:33.646Z"
     },
     {
       "id": "lnc-legales:543642c5f142ea48",
@@ -5672,7 +5873,9 @@
           "from": "2026-11-25T19:00:00+11:00",
           "to": "2026-12-02T19:00:00+11:00"
         }
-      ]
+      ],
+      "gone": true,
+      "goneAt": "2026-12-03T05:23:55.272Z"
     },
     {
       "id": "lnc-legales:c0dfa5dd0ac02a9d",
@@ -5723,7 +5926,7 @@
       "publishedAt": "2026-10-28T00:00:00+11:00",
       "deadline": "2026-11-30T00:00:00+11:00",
       "firstSeen": "2026-10-28T07:48:17.516Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z"
+      "lastSeen": "2026-12-03T05:20:45.214Z"
     },
     {
       "id": "marches-publics-etat:g6l-3094937",
@@ -5867,7 +6070,7 @@
       "publishedAt": "2026-10-26T21:59:02.000Z",
       "deadline": "2026-11-10T12:00:00.000Z",
       "firstSeen": "2026-10-26T22:12:50.172Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "fiaf:f0ba9bc42bbc6023",
@@ -5881,7 +6084,7 @@
         "Consultations"
       ],
       "firstSeen": "2026-10-27T09:29:57.252Z",
-      "lastSeen": "2026-12-02T04:45:29.236Z"
+      "lastSeen": "2026-12-03T05:20:37.427Z"
     },
     {
       "id": "lnc-legales:d4367b45a3bb43f5",
@@ -6092,7 +6295,7 @@
       "publishedAt": "2026-10-27T00:00:00+11:00",
       "deadline": "2026-11-13T11:30:00+11:00",
       "firstSeen": "2026-10-27T09:31:40.127Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z"
+      "lastSeen": "2026-12-03T05:23:31.299Z"
     },
     {
       "id": "marchespublics-nc:f4g-3513",
@@ -6201,7 +6404,7 @@
       "publishedAt": "2026-10-26T03:20:32.000Z",
       "deadline": "2026-11-08T12:00:00.000Z",
       "firstSeen": "2026-10-26T09:37:23.392Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:3074a0b2ce5ad09c",
@@ -6216,7 +6419,7 @@
       "publishedAt": "2026-10-25T22:10:16.000Z",
       "deadline": "2026-11-08T12:00:00.000Z",
       "firstSeen": "2026-10-26T02:40:27.644Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "lnc-legales:86fa7cf544b7eb71",
@@ -6554,7 +6757,7 @@
       "publishedAt": "2026-10-26T00:00:00+11:00",
       "deadline": "2026-11-20T00:00:00+11:00",
       "firstSeen": "2026-10-26T22:10:34.036Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z"
+      "lastSeen": "2026-12-03T05:21:35.192Z"
     },
     {
       "id": "wallis-futuna:f1ebec1fcb0094cb",
@@ -6567,7 +6770,7 @@
       "publishedAt": "2026-10-26T00:00:00+11:00",
       "deadline": "2026-11-27T12:00:00+11:00",
       "firstSeen": "2026-10-26T09:36:24.941Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z"
+      "lastSeen": "2026-12-03T05:23:31.299Z"
     },
     {
       "id": "wallis-futuna:3028726b618f9e5e",
@@ -6700,7 +6903,7 @@
       "publishedAt": "2026-10-23T02:52:00.000Z",
       "deadline": "2026-10-30T12:00:00.000Z",
       "firstSeen": "2026-10-23T09:05:19.939Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:7564d09f54274b10",
@@ -6715,7 +6918,7 @@
       "publishedAt": "2026-10-23T02:34:17.000Z",
       "deadline": "2026-12-06T12:00:00.000Z",
       "firstSeen": "2026-10-23T02:53:59.311Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "province-sud-avis:ec3662e365a02135",
@@ -6726,7 +6929,7 @@
       "publishedAt": "2026-10-23T00:00:00+11:00",
       "deadline": "2026-11-17T00:00:00+11:00",
       "firstSeen": "2026-10-26T22:10:34.036Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "updatedAt": "2026-11-09T01:21:59.197Z",
       "history": [
         {
@@ -7131,7 +7334,7 @@
       "publishedAt": "2026-10-21T02:51:24.000Z",
       "deadline": "2026-11-04T12:00:00.000Z",
       "firstSeen": "2026-10-21T07:40:53.728Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "lnc-legales:b1bed38f3a4767aa",
@@ -7356,7 +7559,7 @@
       "publishedAt": "2026-10-21T00:00:00+11:00",
       "deadline": "2026-11-11T00:00:00+11:00",
       "firstSeen": "2026-10-20T21:36:20.245Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z"
+      "lastSeen": "2026-12-03T05:20:45.214Z"
     },
     {
       "id": "province-sud-avis:024439864dc26bca",
@@ -7367,7 +7570,7 @@
       "publishedAt": "2026-10-21T00:00:00+11:00",
       "deadline": "2026-10-13T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -7697,7 +7900,7 @@
       "publishedAt": "2026-10-20T00:00:00+11:00",
       "deadline": "2026-11-09T00:00:00+11:00",
       "firstSeen": "2026-10-20T17:02:47.033Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z"
+      "lastSeen": "2026-12-03T05:21:35.192Z"
     },
     {
       "id": "province-sud-avis:eea90eb1227c2c37",
@@ -7709,7 +7912,7 @@
       "publishedAt": "2026-10-20T00:00:00+11:00",
       "deadline": "2026-11-09T00:00:00+11:00",
       "firstSeen": "2026-10-20T17:02:47.033Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z"
+      "lastSeen": "2026-12-03T05:21:35.192Z"
     },
     {
       "id": "marchespublics-nc:c5d-3500",
@@ -8028,7 +8231,7 @@
       "publishedAt": "2026-10-19T02:52:13.000Z",
       "deadline": "2026-11-02T12:00:00.000Z",
       "firstSeen": "2026-10-19T04:41:27.061Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "wallis-futuna:f0d8e4c1d9498a37",
@@ -8071,7 +8274,7 @@
       "publishedAt": "2026-10-19T00:00:00+11:00",
       "deadline": "2026-11-19T11:30:00+11:00",
       "firstSeen": "2026-10-20T11:36:09.310Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z"
+      "lastSeen": "2026-12-03T05:23:31.299Z"
     },
     {
       "id": "wallis-futuna:96ccc65e283785b7",
@@ -8084,7 +8287,7 @@
       "publishedAt": "2026-10-19T00:00:00+11:00",
       "deadline": "2026-11-19T11:30:00+11:00",
       "firstSeen": "2026-10-20T11:36:09.310Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z"
+      "lastSeen": "2026-12-03T05:23:31.299Z"
     },
     {
       "id": "lnc-legales:e31e4dbb116c9c4f",
@@ -8217,7 +8420,7 @@
       "url": "https://www.province-sud.nc/aops/aa/avis-dattribution-de-marche-public-deres-octobre-2026/",
       "publishedAt": "2026-10-19T00:00:00+11:00",
       "firstSeen": "2026-10-19T19:56:01.239Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z"
+      "lastSeen": "2026-12-03T05:21:35.192Z"
     },
     {
       "id": "marchespublics-nc:f4g-3486",
@@ -8751,7 +8954,7 @@
       "publishedAt": "2026-10-15T03:07:57.000Z",
       "deadline": "2026-11-01T12:00:00.000Z",
       "firstSeen": "2026-10-15T04:42:28.450Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "cps-appels-offres:f57de3010107e6ff",
@@ -8933,7 +9136,7 @@
       "publishedAt": "2026-10-14T02:37:06.000Z",
       "deadline": "2026-11-08T12:00:00.000Z",
       "firstSeen": "2026-10-14T07:40:50.052Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z",
+      "lastSeen": "2026-12-03T05:23:59.692Z",
       "updatedAt": "2026-10-27T09:32:33.759Z",
       "history": [
         {
@@ -8957,7 +9160,7 @@
       "publishedAt": "2026-10-13T21:50:15.000Z",
       "deadline": "2026-11-10T12:00:00.000Z",
       "firstSeen": "2026-10-14T01:16:25.753Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z"
+      "lastSeen": "2026-12-03T05:23:59.692Z"
     },
     {
       "id": "province-nord:84ce25d442b36954",
@@ -9155,7 +9358,9 @@
       "publishedAt": "2026-10-14T00:00:00+11:00",
       "deadline": "2026-12-03T16:00:00+11:00",
       "firstSeen": "2026-10-14T13:43:01.005Z",
-      "lastSeen": "2026-12-02T04:45:17.374Z"
+      "lastSeen": "2026-12-02T04:45:17.374Z",
+      "gone": true,
+      "goneAt": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:h5j-3472",
@@ -9394,7 +9599,7 @@
       "publishedAt": "2026-10-12T00:00:00+11:00",
       "deadline": "2026-11-16T00:00:00+11:00",
       "firstSeen": "2026-11-13T11:46:42.984Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z"
+      "lastSeen": "2026-12-03T05:20:45.214Z"
     },
     {
       "id": "ifap:ed0402879a841b6d",
@@ -9406,7 +9611,7 @@
       "publishedAt": "2026-10-12T00:00:00+11:00",
       "deadline": "2026-11-16T00:00:00+11:00",
       "firstSeen": "2026-11-13T11:46:42.984Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z"
+      "lastSeen": "2026-12-03T05:20:45.214Z"
     },
     {
       "id": "lnc-legales:f09a89f60c1423dd",
@@ -9861,7 +10066,7 @@
       "publishedAt": "2026-10-09T00:00:00+11:00",
       "deadline": "2026-11-09T11:30:00+11:00",
       "firstSeen": "2026-10-15T11:28:39.532Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z"
+      "lastSeen": "2026-12-03T05:23:31.299Z"
     },
     {
       "id": "lnc-legales:6d576d8732dcbd30",
@@ -9999,7 +10204,7 @@
       "publishedAt": "2026-10-09T00:00:00+11:00",
       "deadline": "2026-11-12T00:00:00+11:00",
       "firstSeen": "2026-10-09T01:10:10.436Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z"
+      "lastSeen": "2026-12-03T05:21:35.192Z"
     },
     {
       "id": "lnc-legales:129251939986cc60",
@@ -10213,7 +10418,7 @@
       "summary": "BTA WARU Pierre Doui à NETCHAOT et BTA GOROMOEDO et MAHOSSEM à TIAKANA La mairie de Koné informe les entrepreneurs du lancement de deux appels d’offres pour la réalisation des travaux d’électrification filaire : Électrification BTA WARU Pierre Doui à NETCHAOT (FER- 2023) sur la commune de Koné Électrification BTA GOROMOEDO et MAHOSSEM à TIAKANA (FER – 2023)... 03/05/2025",
       "url": "https://www.koohne.nc/bta-waru-pierre-doui-a-netchaot-et-bta-goromoedo-et-mahossem-a-tiakana/",
       "firstSeen": "2026-10-08T09:13:00.240Z",
-      "lastSeen": "2026-12-02T04:47:01.947Z",
+      "lastSeen": "2026-12-03T05:22:18.169Z",
       "seed": true,
       "updatedAt": "2026-10-08T23:48:14.104Z",
       "history": [
@@ -10233,7 +10438,7 @@
       "summary": "Réalisation des repas dans les écoles maternelles et primaires publiques Le Maire de la Commune de KONE informe les entreprises qu’il lance un appel d’offres ouvert concernant : Le transport des repas dans les écoles maternelles et primaires publiques de Koné pour les années 2024, 2025 et 2026. 06/10/2023",
       "url": "https://www.koohne.nc/realisation-des-repas-dans-les-ecoles-maternelles-et-primaires-publiques/",
       "firstSeen": "2026-10-08T09:13:00.240Z",
-      "lastSeen": "2026-12-02T04:47:01.947Z",
+      "lastSeen": "2026-12-03T05:22:18.169Z",
       "seed": true,
       "updatedAt": "2026-10-08T23:48:14.104Z",
       "history": [
@@ -10253,7 +10458,7 @@
       "summary": "Le transport des repas dans les écoles maternelles et primaires publiques Le Maire de la Commune de KONE informe les entreprises qu’il lance un appel d’offres ouvert concernant : le transport des repas dans les écoles maternelles et primaires publiques de Koné pour les années 2024, 2025 et 2026. L’appel d’offres est constitué de six (6) lots : ... 06/10/2023",
       "url": "https://www.koohne.nc/le-transport-des-repas-dans-les-ecoles-maternelles-et-primaires-publiques/",
       "firstSeen": "2026-10-08T09:13:00.240Z",
-      "lastSeen": "2026-12-02T04:47:01.947Z",
+      "lastSeen": "2026-12-03T05:22:18.169Z",
       "seed": true,
       "updatedAt": "2026-10-08T23:48:14.104Z",
       "history": [
@@ -10272,7 +10477,7 @@
       "title": "2025.01.13 Maîtrise d'oeuvre pour le renouvellement des conduites d'eau potable - plan pluriannuel 2024-2028",
       "url": "https://www.ville-dumbea.nc/sites/default/files/datocms/1736891526-285-ddp-sdd_communique-attrib_m-24e15_signe.pdf",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -10282,7 +10487,7 @@
       "title": "2025.01.08 Entretien courant des réseaux d’eaux pluviales du domaine public et entretien des réseaux et ouvrages d’assainissement des équipements publics de la Ville de Dumbéa - Années 2025 et 2026",
       "url": "https://www.ville-dumbea.nc/sites/default/files/datocms/1736379868-2728-ddp-scv_communique-attrib_m-24s17_btp-boufeneche_signe.pdf",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -10292,7 +10497,7 @@
       "title": "2024.12.31 Propreté urbaine de la Ville de Dumbéa - Années 2025 et 2026",
       "url": "https://www.ville-dumbea.nc/sites/default/files/datocms/1736379961-3007-ddp-scv_communique-attrib_m-24s18_signe.pdf",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -10302,7 +10507,7 @@
       "title": "2024.07.16 Marché pluriannuel de travaux relatifs à la réfection et l’entretien de voiries communales 2024-2026",
       "url": "https://www.ville-dumbea.nc/sites/default/files/datocms/1721344038-1149-ddp-scv_com-attribution_m-24t04-24t05-24t06_ppi-refect-entretien24-26-ok-rr.pdf",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -10312,7 +10517,7 @@
       "title": "Viabilisation de la 1ère tranche du lotissement TOUGOUPE situé à l'Est du village de Koumac.",
       "url": "https://www.mairie-koumac.nc/_files/ugd/07532d_3dfee2f822db4b4a8464782c311f2049.pdf",
       "firstSeen": "2026-10-08T09:12:53.375Z",
-      "lastSeen": "2026-12-02T04:45:36.869Z",
+      "lastSeen": "2026-12-03T05:20:49.661Z",
       "seed": true
     },
     {
@@ -10323,7 +10528,7 @@
       "summary": "Avis d'enquête publique Approbation du plan de servitudes aéronautiques de dégagement (PSA de l'aérodrome de Koumac",
       "url": "https://www.mairie-koumac.nc/_files/ugd/07532d_ca9aaa50de334e8c94865c9b65ac1c07.pdf",
       "firstSeen": "2026-10-08T09:12:53.375Z",
-      "lastSeen": "2026-12-02T04:45:36.869Z",
+      "lastSeen": "2026-12-03T05:20:49.661Z",
       "seed": true,
       "updatedAt": "2026-10-08T09:32:00.411Z",
       "history": [
@@ -10379,7 +10584,7 @@
       "summary": "Avis appel public à concurrence : entretien clims (91.22 Ko)",
       "url": "https://www.cci.nc/sites/default/files/media-files/Dossier%20de%20consultation.docx",
       "firstSeen": "2026-10-08T09:12:46.729Z",
-      "lastSeen": "2026-12-02T04:45:23.751Z",
+      "lastSeen": "2026-12-03T05:20:29.994Z",
       "seed": true
     },
     {
@@ -10390,7 +10595,7 @@
       "summary": "Avis appel public à concurrence : prestation d’entretien et de nettoyage (85.9 Ko)",
       "url": "https://www.cci.nc/sites/default/files/media-files/Lettre%20de%20consultation_entretien_locaux.docx",
       "firstSeen": "2026-10-08T09:12:46.729Z",
-      "lastSeen": "2026-12-02T04:45:23.751Z",
+      "lastSeen": "2026-12-03T05:20:29.994Z",
       "seed": true
     },
     {
@@ -10401,7 +10606,7 @@
       "summary": "Avis d'appel public à concurrence \"Prestation touristique\" gare maritime : cliquer ICI.",
       "url": "https://www.cci.nc/sites/default/files/media-files/AC%20-%20Prestataire%20touristique.pdf",
       "firstSeen": "2026-10-08T09:12:46.729Z",
-      "lastSeen": "2026-12-02T04:45:23.751Z",
+      "lastSeen": "2026-12-03T05:20:29.994Z",
       "seed": true
     },
     {
@@ -10808,7 +11013,7 @@
       "publishedAt": "2026-10-07T03:47:54.000Z",
       "deadline": "2026-11-04T12:00:00.000Z",
       "firstSeen": "2026-10-08T07:01:12.138Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z",
+      "lastSeen": "2026-12-03T05:23:59.692Z",
       "seed": true,
       "status": "Advertised"
     },
@@ -11326,7 +11531,7 @@
       "publishedAt": "2026-10-06T00:00:00+11:00",
       "deadline": "2026-11-20T00:00:00+11:00",
       "firstSeen": "2026-10-26T09:33:39.860Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z"
+      "lastSeen": "2026-12-03T05:20:45.214Z"
     },
     {
       "id": "marches-publics-etat:g6l-3058249",
@@ -11367,7 +11572,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15364/126184/file/Cahier%20des%20charges%20Goodies%20WF%20Tourisme%20valid%C3%A9.pdf",
       "publishedAt": "2026-10-06T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "deadline": "2026-10-19T17:00:00+11:00",
       "updatedAt": "2026-10-08T09:32:04.922Z",
@@ -11552,7 +11757,7 @@
       "deadline": "2027-01-04T12:00:00+11:00",
       "lots": 7,
       "firstSeen": "2026-10-08T09:13:16.353Z",
-      "lastSeen": "2026-12-02T04:47:53.682Z",
+      "lastSeen": "2026-12-03T05:23:55.272Z",
       "seed": true,
       "updatedAt": "2026-11-10T19:34:22.719Z",
       "history": [
@@ -11659,7 +11864,7 @@
       "publishedAt": "2026-10-02T03:19:34.000Z",
       "deadline": "2026-11-08T12:00:00.000Z",
       "firstSeen": "2026-10-08T07:01:12.138Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z",
+      "lastSeen": "2026-12-03T05:23:59.692Z",
       "seed": true,
       "status": "Advertised",
       "updatedAt": "2026-10-27T09:32:33.759Z",
@@ -11685,7 +11890,7 @@
         "appels offres"
       ],
       "firstSeen": "2026-10-08T09:12:48.919Z",
-      "lastSeen": "2026-12-02T04:45:30.486Z",
+      "lastSeen": "2026-12-03T05:20:39.028Z",
       "seed": true
     },
     {
@@ -11901,7 +12106,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/2026-10/11488_Com-AT-AO-Carburants-2027-2028_signe.pdf",
       "publishedAt": "2026-10-01T00:00:00+11:00",
       "firstSeen": "2026-10-28T00:53:00.229Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z"
+      "lastSeen": "2026-12-03T05:22:15.280Z"
     },
     {
       "id": "wallis-futuna:9812e6ab7e05d191",
@@ -11927,7 +12132,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15353/126085/file/Avis%20de%20march%C3%A9.pdf",
       "publishedAt": "2026-10-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "reference": "2026-E-PA-57-SBL",
       "deadline": "2026-10-28T11:30:00+11:00",
@@ -12152,7 +12357,7 @@
       "publishedAt": "2026-09-28T22:42:58.000Z",
       "deadline": "2026-11-01T12:00:00.000Z",
       "firstSeen": "2026-10-08T07:01:12.138Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z",
+      "lastSeen": "2026-12-03T05:23:59.692Z",
       "seed": true,
       "status": "Advertised",
       "updatedAt": "2026-10-22T00:25:51.600Z",
@@ -12177,7 +12382,7 @@
       "publishedAt": "2026-09-28T22:27:56.000Z",
       "deadline": "2026-11-01T12:00:00.000Z",
       "firstSeen": "2026-10-08T07:01:12.138Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z",
+      "lastSeen": "2026-12-03T05:23:59.692Z",
       "seed": true,
       "status": "Advertised",
       "updatedAt": "2026-10-22T00:25:51.600Z",
@@ -12207,7 +12412,9 @@
       "deadline": "2026-12-02T16:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:16.353Z",
       "lastSeen": "2026-12-02T04:47:53.682Z",
-      "seed": true
+      "seed": true,
+      "gone": true,
+      "goneAt": "2026-12-03T05:23:55.272Z"
     },
     {
       "id": "marches-publics-etat:g6l-3075834",
@@ -12295,7 +12502,7 @@
       "publishedAt": "2026-09-29T00:00:00+11:00",
       "deadline": "2026-11-03T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true,
       "updatedAt": "2026-10-11T18:54:51.786Z",
       "history": [
@@ -12521,7 +12728,7 @@
       "publishedAt": "2026-09-28T00:00:00+11:00",
       "deadline": "2026-10-23T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -12713,7 +12920,7 @@
       "publishedAt": "2026-09-23T04:14:37.000Z",
       "deadline": "2026-11-04T12:00:00.000Z",
       "firstSeen": "2026-10-08T07:01:12.138Z",
-      "lastSeen": "2026-12-02T04:47:59.181Z",
+      "lastSeen": "2026-12-03T05:23:59.692Z",
       "seed": true,
       "status": "Advertised"
     },
@@ -12771,7 +12978,7 @@
       "publishedAt": "2026-09-23T00:00:00+11:00",
       "deadline": "2026-10-19T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -12954,7 +13161,9 @@
           "from": "2026-11-18T15:00:00+11:00",
           "to": "2026-12-03T15:00:00+11:00"
         }
-      ]
+      ],
+      "gone": true,
+      "goneAt": "2026-12-03T05:20:25.183Z"
     },
     {
       "id": "marchespublics-nc:m8b-3427",
@@ -13084,7 +13293,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15340/125943/file/avis%20de%20march%C3%A9%20-%20enrochements%20Wallis.pdf",
       "publishedAt": "2026-09-21T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "reference": "2026-T-AO-56-ENV",
       "deadline": "2026-10-27T11:30:00+11:00",
@@ -13108,7 +13317,7 @@
       "publishedAt": "2026-09-21T00:00:00+11:00",
       "deadline": "2026-10-12T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -13288,7 +13497,7 @@
       "publishedAt": "2026-09-18T00:00:00+11:00",
       "deadline": "2026-10-26T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -13301,7 +13510,7 @@
       "publishedAt": "2026-09-18T00:00:00+11:00",
       "deadline": "2026-10-26T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -13314,7 +13523,7 @@
       "publishedAt": "2026-09-18T00:00:00+11:00",
       "deadline": "2026-10-14T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -13619,7 +13828,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-09/26_EFO03_CONS.pdf",
       "publishedAt": "2026-09-16T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "status": "Expirée",
       "deadline": "2026-10-30T00:00:00+11:00",
@@ -13753,7 +13962,7 @@
       "url": "https://www.province-sud.nc/aops/apc/daem-apc-02-26/",
       "publishedAt": "2026-09-15T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -13764,7 +13973,7 @@
       "url": "https://www.province-sud.nc/aops/aa/202608/",
       "publishedAt": "2026-09-15T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -13863,7 +14072,7 @@
       "url": "https://www.province-sud.nc/aops/aa/avis-dattribution-de-marche-public-daem-aout-2026/",
       "publishedAt": "2026-09-14T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -13875,7 +14084,7 @@
       "url": "https://www.province-sud.nc/aops/apc/avis-dappel-public-a-concurrence-ndaem-apc-15-26-entretien-anti-graffitis-des-ouvrages-dart-sur-les-voies-express-de-la-province-sud/",
       "publishedAt": "2026-09-14T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -13978,7 +14187,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15323/125775/file/Avis%20de%20march%C3%A9%20-%20MOE%20Vailepo.pdf",
       "publishedAt": "2026-09-10T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "reference": "2026-T-PA-54-ENV",
       "deadline": "2026-10-06T11:30:00+11:00",
@@ -14117,7 +14326,7 @@
       "url": "https://www.province-sud.nc/aops/ao/avis-dappel-doffre-ndaem-ao-13-26-maintenance-et-entretien-des-installations-de-climatisation-ventilation-et-traitement-dair-des-batiments-alloues-a-la-province-sud/",
       "publishedAt": "2026-09-07T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14129,7 +14338,7 @@
       "url": "https://www.province-sud.nc/aops/apc/daem-ao-09-26/",
       "publishedAt": "2026-09-07T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14141,7 +14350,7 @@
       "url": "https://www.province-sud.nc/aops/ao/daem-ao-15-25/",
       "publishedAt": "2026-09-07T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14194,7 +14403,7 @@
       "url": "https://www.province-sud.nc/aops/apc/avis-dappel-public-a-concurrence-ndpass-apc-02-26-gestion-du-parc-de-materiel-medical-mis-a-la-disposition-de-beneficiaires-du-regime-daide-medicale-gere-par-la-province-sud/",
       "publishedAt": "2026-09-04T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14206,7 +14415,7 @@
       "url": "https://www.province-sud.nc/aops/apc/avis-dappel-public-a-concurrence-n-daem-apc-16-26-travaux-de-curage-de-fosses-sur-les-routes-provinciales-sud/",
       "publishedAt": "2026-09-04T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14218,7 +14427,7 @@
       "url": "https://www.province-sud.nc/aops/apc/avis-dappel-public-a-concurrence-n-daem-apc-14-26-travaux-de-reprofilage-daccotements-sur-les-routes-provinciales-sud/",
       "publishedAt": "2026-09-04T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14229,7 +14438,7 @@
       "url": "https://www.province-sud.nc/aops/apc/apc-deres0309-restauration-de-linternat-provincial-henriette-pentecost-durant-lannee-scolaire-2027/",
       "publishedAt": "2026-09-03T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14243,7 +14452,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -14270,7 +14479,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15303/125615/file/Avis%20de%20march%C3%A9.pdf",
       "publishedAt": "2026-09-02T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "reference": "2026-E-PA-53-SEAC",
       "deadline": "2026-09-22T11:30:00+11:00",
@@ -14292,7 +14501,7 @@
       "url": "https://www.province-sud.nc/aops/apc/ao-dpass09001-contrats-de-prestations-medico-sociales-pour-la-direction-de-laction-sanitaire-et-sociale-pour-lannee-2027/",
       "publishedAt": "2026-09-02T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14318,7 +14527,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15296/125581/file/Note%20sign%C3%A9e.pdf",
       "publishedAt": "2026-09-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "deadline": "2026-08-27T11:30:00+11:00",
       "updatedAt": "2026-10-08T09:32:04.922Z",
@@ -14339,7 +14548,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/2026-09/11025_Com-AT-AO-Collecte-OM-2027_signe.pdf",
       "publishedAt": "2026-09-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -14350,7 +14559,7 @@
       "url": "https://www.province-sud.nc/aops/apc/dddt-apc-03-26/",
       "publishedAt": "2026-09-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14361,7 +14570,7 @@
       "url": "https://www.province-sud.nc/aops/apc/dddt-apc-02-26/",
       "publishedAt": "2026-09-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14415,7 +14624,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-08/26_STS20_CONS.pdf",
       "publishedAt": "2026-08-26T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "status": "Expirée",
       "updatedAt": "2026-10-08T09:43:08.594Z",
@@ -14436,7 +14645,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-08/26_STS19_CONS.pdf",
       "publishedAt": "2026-08-26T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "updatedAt": "2026-10-08T09:43:08.594Z",
       "history": [
@@ -14463,7 +14672,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-08/26_STS21_CONS.pdf",
       "publishedAt": "2026-08-25T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "status": "Expirée",
       "updatedAt": "2026-10-08T09:43:08.594Z",
@@ -14484,7 +14693,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-08/26_RHM05_CONS.pdf",
       "publishedAt": "2026-08-25T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "status": "Expirée",
       "updatedAt": "2026-10-08T09:43:08.594Z",
@@ -14549,7 +14758,7 @@
       "url": "https://www.province-sud.nc/aops/ao/ao-del-ssp-08-2026/",
       "publishedAt": "2026-08-17T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14607,7 +14816,7 @@
       "url": "https://www.province-sud.nc/aops/ao/dddtao-01-2026/",
       "publishedAt": "2026-08-12T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14632,7 +14841,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-08/26_SIMEF_0.pdf",
       "publishedAt": "2026-08-10T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "status": "Expirée",
       "updatedAt": "2026-10-08T09:43:08.594Z",
@@ -14669,7 +14878,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15261/125313/file/SEAC-Avis%20rectificatif%20march%C3%A9%20-%20prolongation.pdf",
       "publishedAt": "2026-08-06T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "reference": "2026-E-PA-24-SEAC",
       "deadline": "2026-08-19T11:30:00+11:00",
@@ -14691,7 +14900,7 @@
       "url": "https://www.province-sud.nc/aops/apc/apcderes060/",
       "publishedAt": "2026-08-06T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14705,7 +14914,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -14752,7 +14961,7 @@
       "url": "https://www.province-sud.nc/aops/ao/daem-ao-06-26/",
       "publishedAt": "2026-08-04T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -14794,7 +15003,7 @@
       "url": "https://www.polynesie-francaise.gouv.fr/contenu/telechargement/54781/350422/file/Avis%20de%20publicit%C3%A9_2026_SOLIMPRESS.pdf",
       "publishedAt": "2026-08-03T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:03.204Z",
-      "lastSeen": "2026-12-02T04:47:41.180Z",
+      "lastSeen": "2026-12-03T05:23:38.385Z",
       "seed": true
     },
     {
@@ -14806,7 +15015,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15250/125219/file/Avis%20de%20march%C3%A9.pdf",
       "publishedAt": "2026-08-03T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "reference": "2026-T-AO-29-TP",
       "deadline": "2026-08-28T11:30:00+11:00",
@@ -14829,7 +15038,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15251/125224/file/avis%20de%20march%C3%A9.pdf",
       "publishedAt": "2026-08-03T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "reference": "2026-T-AO-25-TP",
       "deadline": "2026-08-28T11:30:00+11:00",
@@ -14853,7 +15062,7 @@
       "url": "https://www.portdepapeete.pf/2026/08/26/avis-dappel-public-a-candidatures-n2026-27pour-lattribution-dautorisations-doutillage-prive-avec-obligation-de-service-public-sur-le-terminal-de-commerce-inte/",
       "publishedAt": "2026-08-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:09.865Z",
-      "lastSeen": "2026-12-02T04:47:46.027Z",
+      "lastSeen": "2026-12-03T05:23:44.370Z",
       "seed": true,
       "updatedAt": "2026-10-08T23:49:40.798Z",
       "history": [
@@ -14964,7 +15173,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-09/26_SAS11_CONS_PROLONGATION.pdf",
       "publishedAt": "2026-07-30T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "status": "Expirée",
       "updatedAt": "2026-10-08T09:43:08.594Z",
@@ -14985,7 +15194,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-07/2026_SAS12_CONS%20%281%29.pdf",
       "publishedAt": "2026-07-30T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "updatedAt": "2026-10-08T09:43:08.594Z",
       "history": [
@@ -15012,7 +15221,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-07/26_SAS15_CONS.pdf",
       "publishedAt": "2026-07-30T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "updatedAt": "2026-10-08T09:43:08.594Z",
       "history": [
@@ -15039,7 +15248,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-07/26_SAS13_CONS.pdf",
       "publishedAt": "2026-07-30T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "updatedAt": "2026-10-08T09:43:08.594Z",
       "history": [
@@ -15082,7 +15291,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15235/125068/file/Avis%20de%20march%C3%A9.pdf",
       "publishedAt": "2026-07-21T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "reference": "2026-T-PA-51-ENV",
       "deadline": "2026-08-17T11:30:00+11:00",
@@ -15120,7 +15329,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15224/124991/file/avis%20de%20march%C3%A9.pdf",
       "publishedAt": "2026-07-17T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "reference": "2026-T-PA-35-ENV",
       "deadline": "2026-08-10T11:30:00+11:00",
@@ -15171,7 +15380,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15218/124961/file/Avis%20de%20consultation%202026%20-%20website%20WF%20Tourisme.pdf",
       "publishedAt": "2026-07-10T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "deadline": "2026-07-27T00:00:00+11:00",
       "updatedAt": "2026-10-08T09:32:04.922Z",
@@ -15207,7 +15416,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15220/124971/file/Avis%20de%20consultation%202026%20-%20cartes%20touristiques%20WF.pdf",
       "publishedAt": "2026-07-10T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "deadline": "2026-07-27T00:00:00+11:00",
       "updatedAt": "2026-10-08T09:32:04.922Z",
@@ -15242,7 +15451,7 @@
       "url": "https://www.province-sud.nc/aops/aa/attribution-de-marche-public-dsin-juillet-2026/",
       "publishedAt": "2026-07-09T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15257,7 +15466,7 @@
         "Procurements"
       ],
       "firstSeen": "2026-10-08T09:13:15.736Z",
-      "lastSeen": "2026-12-02T04:47:52.626Z",
+      "lastSeen": "2026-12-03T05:23:54.498Z",
       "seed": true
     },
     {
@@ -15284,7 +15493,7 @@
       "url": "https://www.polynesie-francaise.gouv.fr/contenu/telechargement/54738/350109/file/Avis%20de%20publicit%C3%A9_2026_Securisation_hall_accueil_HCRPF.pdf",
       "publishedAt": "2026-07-07T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:03.204Z",
-      "lastSeen": "2026-12-02T04:47:41.180Z",
+      "lastSeen": "2026-12-03T05:23:38.385Z",
       "seed": true
     },
     {
@@ -15296,7 +15505,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15205/124854/file/Avis%20de%20march%C3%A9.pdf",
       "publishedAt": "2026-07-07T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true,
       "reference": "2026-E-PA-23-SEAC",
       "deadline": "2026-08-07T11:30:00+11:00",
@@ -15318,7 +15527,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-07/26_IDF04_CONS.pdf",
       "publishedAt": "2026-07-03T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "status": "Expirée",
       "updatedAt": "2026-10-08T09:43:08.594Z",
@@ -15340,7 +15549,7 @@
       "url": "https://www.province-sud.nc/aops/ao/avis-dappel-doffre-n-daem-ao-11-26-exploitation-de-la-desserte-maritime-de-passagers-entre-noumea-et-lile-des-pins/",
       "publishedAt": "2026-07-02T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15352,7 +15561,7 @@
       "url": "https://www.province-sud.nc/aops/daem-ao-14-25/",
       "publishedAt": "2026-07-02T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15364,7 +15573,7 @@
       "url": "https://www.province-sud.nc/aops/ao/ao-deres-0207/",
       "publishedAt": "2026-07-02T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15375,7 +15584,7 @@
       "url": "https://www.ifap.nc/sites/default/files/2026-07/26_IDF05_CONS.pdf",
       "publishedAt": "2026-07-02T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:52.604Z",
-      "lastSeen": "2026-12-02T04:45:33.944Z",
+      "lastSeen": "2026-12-03T05:20:45.214Z",
       "seed": true,
       "status": "Expirée",
       "updatedAt": "2026-10-08T09:43:08.594Z",
@@ -15397,7 +15606,7 @@
       "url": "https://www.portdepapeete.pf/2026/07/08/appel-a-projets/",
       "publishedAt": "2026-07-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:09.865Z",
-      "lastSeen": "2026-12-02T04:47:46.027Z",
+      "lastSeen": "2026-12-03T05:23:44.370Z",
       "seed": true
     },
     {
@@ -15409,7 +15618,7 @@
       "url": "https://www.unc.nc/wp-content/uploads/2026/07/Avis-appel-offre-marche-aerien-2026.pdf",
       "publishedAt": "2026-07-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.021Z",
-      "lastSeen": "2026-12-02T04:46:58.538Z",
+      "lastSeen": "2026-12-03T05:22:13.109Z",
       "seed": true,
       "deadline": "2026-08-31T15:00:00+11:00",
       "updatedAt": "2026-10-08T09:32:03.086Z",
@@ -15455,7 +15664,7 @@
       "url": "https://www.province-sud.nc/aops/aa/avis-dattribution-de-marche-public-daem-juillet-2026/",
       "publishedAt": "2026-07-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15466,7 +15675,7 @@
       "url": "https://www.province-sud.nc/aops/aa/avis-dattribution-de-marche-public-deres-juillet-2026/",
       "publishedAt": "2026-07-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15478,7 +15687,7 @@
       "url": "https://www.province-sud.nc/aops/apc/apcderes0107/",
       "publishedAt": "2026-07-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15513,7 +15722,7 @@
       "url": "https://www.province-sud.nc/aops/ao/avis-dappel-doffre-n-daem-07-26-reamenagement-et-extension-de-laccueil-et-renovation-de-la-maison-de-la-nature-au-parc-provincial-zoologique-et-forestier-ppzf-michel-corbasson-a-noum/",
       "publishedAt": "2026-06-26T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15524,7 +15733,7 @@
       "reference": "2026-HC988",
       "url": "https://www.nouvelle-caledonie.gouv.fr/Publications/Marches-publics/Avis-d-appel-a-la-concurrence-n-2026-HC988-Vehicules",
       "firstSeen": "2026-10-08T09:12:50.881Z",
-      "lastSeen": "2026-12-02T04:45:32.182Z",
+      "lastSeen": "2026-12-03T05:20:40.548Z",
       "seed": true,
       "summary": "Avis d'appel à la concurrence n°2026-HC988- Véhicules Mis à jour le 23/06/2026 1 – Identification de l’acheteur public : HAUT-COMMISSARIAT de la République en Nouvelle-Calédonie 9 bis rue de la République BP C5 98844 NOUMEA CEDEX 2 – Mode de passation : Marché de fournitures et de services passé sous la forme d’un appel d’offres ouvert. 3 – Objet de la consultation: Accord-cadre multi-attributaire à marchés subséquents relatif à la fourniture et la livraison de véhicules neufs et d'occasion pour les besoins des services de l'Etat en Nouvelle-Calédonie n°2026_HC988_VEHICULES 4 – Modalités d’obtention du dossier : Les candidats doivent retirer les dossiers par voie électronique, sur la plateforme des achats de l’État (PLACE) : https://www.marches-publics.gouv.fr/ 5 – Présentation des offres : Les entreprises devront présenter un dossier complet tel que décrit au règlement de consultation. 6 – Réception des offres : Les offres doivent être transmises par voie électronique sur la plateforme des achats de l’État (PLACE) : https://www.marches-publics.gouv.fr/ selon les conditions fixées dans le règlement de la consultation. 7 – Date et heure limites de réception des plis : Le mercredi 22",
       "publishedAt": "2026-06-23T00:00:00+11:00"
@@ -15561,7 +15770,7 @@
       "url": "https://www.province-sud.nc/aops/ao/daem-ao-03-26/",
       "publishedAt": "2026-06-16T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15573,7 +15782,7 @@
       "url": "https://www.province-sud.nc/aops/ao/daem-ao-10-26/",
       "publishedAt": "2026-06-16T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15631,7 +15840,7 @@
       "url": "https://www.province-sud.nc/aops/apc/daem-apc-38-25/",
       "publishedAt": "2026-06-09T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15642,7 +15851,7 @@
       "url": "https://www.province-sud.nc/aops/apc/avis-dappel-public-a-concurrence-modificatif-n2-daem-apc-07-26-travaux-de-rehabilitation-des-batiments-du-site-touristique-de-lilot-amedee/",
       "publishedAt": "2026-06-08T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15692,7 +15901,7 @@
         "Procurements"
       ],
       "firstSeen": "2026-10-08T09:13:15.736Z",
-      "lastSeen": "2026-12-02T04:47:52.626Z",
+      "lastSeen": "2026-12-03T05:23:54.498Z",
       "seed": true
     },
     {
@@ -15703,7 +15912,7 @@
       "url": "https://www.province-sud.nc/aops/aa/avis-dattribution-de-marche-public-daem-mois-de-juin-2026/",
       "publishedAt": "2026-06-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15797,7 +16006,7 @@
       "url": "https://www.province-sud.nc/aops/apc/avis-dappel-public-a-concurrence-modificatif-n1-daem-apc-08-26-etude-de-risques-et-dimpact-environnemental-projet-viaduc-mont-dore/",
       "publishedAt": "2026-05-26T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-02T04:46:20.200Z",
+      "lastSeen": "2026-12-03T05:21:35.192Z",
       "seed": true
     },
     {
@@ -15869,7 +16078,7 @@
       "url": "https://www.wallis-et-futuna.gouv.fr/contenu/telechargement/15133/124353/file/20260520-tx%20renov%20LPA.pdf",
       "publishedAt": "2026-05-20T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:01.667Z",
-      "lastSeen": "2026-12-02T04:47:40.029Z",
+      "lastSeen": "2026-12-03T05:23:31.299Z",
       "seed": true
     },
     {
@@ -15883,7 +16092,7 @@
         "Égalité des genres et des droits interfamiliaux"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -15965,7 +16174,7 @@
       "reference": "2026-HC988",
       "url": "https://www.nouvelle-caledonie.gouv.fr/Publications/Marches-publics/Avis-d-appel-a-la-concurrence-n-2026-HC988-consommables-informatiques",
       "firstSeen": "2026-10-08T09:12:50.881Z",
-      "lastSeen": "2026-12-02T04:45:32.182Z",
+      "lastSeen": "2026-12-03T05:20:40.548Z",
       "seed": true,
       "summary": "Avis d'appel à la concurrence n°2026-HC988 consommables informatiques Mis à jour le 27/04/2026 1 – Identification de l’acheteur public : HAUT-COMMISSARIAT de la République en Nouvelle-Calédonie 9 bis rue de la République BP C5 98844 NOUMEA CEDEX 2 – Mode de passation : Marché de fournitures et de services passé sous la forme d’un appel d’offres ouvert. 3 – Objet de la consultation: Fourniture de consommables pour impression et petits matériels informatiques pour le Haut-Commissariat de la République en Nouvelle-Calédonie et la Direction territoriale de la police Nationale de Nouvelle-Calédonie 4 – Modalités d’obtention du dossier : Les candidats doivent retirer les dossiers par voie électronique, sur la plateforme des achats de l’État (PLACE) : https://www.marches-publics.gouv.fr/ 5 – Présentation des offres : Les entreprises devront présenter un dossier complet tel que décrit au règlement de consultation. 6 – Réception des offres : Les offres doivent être transmises par voie électronique sur la plateforme des achats de l’État (PLACE) : https://www.marches-publics.gouv.fr/ selon les conditions fixées dans le règlement de la consultation. 7 – Date et heure limites de réception des p",
       "publishedAt": "2026-04-27T00:00:00+11:00"
@@ -16033,7 +16242,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16056,7 +16265,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/2026-04/4256%20SDD_Communique_attribution_CT%20SCIAGE%20BETON.pdf",
       "publishedAt": "2026-04-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -16072,7 +16281,7 @@
         "Procurements"
       ],
       "firstSeen": "2026-10-08T09:13:15.736Z",
-      "lastSeen": "2026-12-02T04:47:52.626Z",
+      "lastSeen": "2026-12-03T05:23:54.498Z",
       "seed": true
     },
     {
@@ -16086,7 +16295,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16184,7 +16393,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/2026-03/3701%20SDD_Communique_attribution_CT%20ASSYSTEM%20NC.pdf",
       "publishedAt": "2026-03-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -16220,7 +16429,7 @@
       "title": "Avis d'appel à la concurrence MAPA 2026/HC988 - Entretien des espaces verts",
       "url": "https://www.nouvelle-caledonie.gouv.fr/Publications/Marches-publics/Avis-d-appel-a-la-concurrence-MAPA-2026-HC988-Entretien-des-espaces-verts",
       "firstSeen": "2026-10-08T09:12:50.881Z",
-      "lastSeen": "2026-12-02T04:45:32.182Z",
+      "lastSeen": "2026-12-03T05:20:40.548Z",
       "seed": true,
       "summary": "Avis d'appel à la concurrence MAPA 2026/HC988 - Entretien des espaces verts Mis à jour le 25/02/2026 AVIS D’APPEL A LA CONCURRENCE MAPA 2026/HC988_ENTRETIEN DES ESPACES VERTS DE LA SUBDIVISION ADMINISTRATIVE NORD DE KONE ET DE L’ANTENNE DE POINDIMIE 1 – Identification de l’organisme qui passe le marché : HAUT-COMMISSARIAT de la République en Nouvelle-Calédonie 1, avenue du Maréchal Foch BP C5 98844 NOUMEA CEDEX 2 – Mode de passation : Marché à procédure adaptée de services et fournitures. 3 – Objet du marché : Prestations d’entretien des espaces verts de la Subdivision Administrative Nord de Koné et de l’antenne de Poindimié. 4 – Modalités d’obtention du dossier : Dès parution du présent avis, le dossier de consultation des entreprises (DCE) peut être retiré, par voie électronique sur la PLACE à l’adresse : https://www.marches-publics.gouv.fr 5 – Présentation des offres : Les entreprises devront présenter un dossier complet tel que décrit au règlement de la consultation. 6 – Réception des offres : Les offres doivent être transmises par voie électronique sur la plateforme des achats de l’Etat (PLACE) à l’adresse suivante : https://www.marches-publics.gouv.fr selon les conditions fix",
       "publishedAt": "2026-02-25T00:00:00+11:00"
@@ -16233,7 +16442,7 @@
       "reference": "2026/HC988",
       "url": "https://www.nouvelle-caledonie.gouv.fr/Publications/Marches-publics/Avis-d-appel-a-la-concurrence-n-2026-HC988-Bulletins-de-vote",
       "firstSeen": "2026-10-08T09:12:50.881Z",
-      "lastSeen": "2026-12-02T04:45:32.182Z",
+      "lastSeen": "2026-12-03T05:20:40.548Z",
       "seed": true,
       "summary": "Avis d'appel à la concurrence n°2026/HC988 Bulletins de vote Mis à jour le 13/02/2026 AVIS D’APPEL A LA CONCURRENCE N°2026_HC988_BULLETINS_DE_VOTE 1 – Identification de l’organisme qui passe le marché : HAUT-COMMISSARIAT de la République en Nouvelle-Calédonie 9 bis rue de la République BP C5 98844 NOUMEA CEDEX 2 – Mode de passation : Marché de prestation à procédure formalisée. Appel d’offres ouvert. 3 – Objet du marché : Accord cadre relatif à l’impression et la livraison de bulletins de vote à l’occasion de toute élection présidentielle ou référendum national pour le haut-commissariat de la République en Nouvelle-Calédonie et l’administration supérieure des îles de Wallis et Futuna 4 – Modalités d’obtention du dossier : Les candidats doivent retirer les dossiers par voie électronique, sur la plateforme des achats de l’État (PLACE) : https://www.marches-publics.gouv.fr/ 5 – Présentation des offres : Les entreprises devront présenter un dossier complet tel que décrit au règlement de consultation. 6 – Réception des offres : Les offres doivent être transmises par voie électronique sur la plateforme des achats de l’État (PLACE) : https://www.marches-publics.gouv.fr/ selon les conditio",
       "publishedAt": "2026-02-13T00:00:00+11:00"
@@ -16249,7 +16458,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16416,7 +16625,7 @@
         "Environnement"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16468,7 +16677,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16482,7 +16691,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16496,7 +16705,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16510,7 +16719,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16524,7 +16733,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16538,7 +16747,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16552,7 +16761,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16563,7 +16772,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/2025-12/16825%20DDP-SCV_Communiqu%C3%A9%20attribution_AO%20EV%202026-27.pdf",
       "publishedAt": "2025-12-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -16625,7 +16834,7 @@
       "title": "AVIS RECTIFICATIF - Modification de la durée pour les marchés d’hygiène de nettoyage,",
       "url": "https://www.nouvelle-caledonie.gouv.fr/Publications/Marches-publics/AVIS-RECTIFICATIF-Modification-de-la-duree-pour-les-marches-d-hygiene-de-nettoyage",
       "firstSeen": "2026-10-08T09:12:50.881Z",
-      "lastSeen": "2026-12-02T04:45:32.182Z",
+      "lastSeen": "2026-12-03T05:20:40.548Z",
       "seed": true,
       "summary": "AVIS RECTIFICATIF - Modification de la durée pour les marchés d’hygiène de nettoyage, Mis à jour le 21/11/2025 AVIS RECTIFICATIF Modification de la durée Pour les marchés d’hygiène de nettoyage, de produits d’entretien et emballages alimentaire pour la cuisine du Centre Pénitentiaire de Nouméa et du Centre de Détention de Koné (2026 -2030) Identification de l’organisme qui passe les marchés : Ministère de la Justice Mission des services pénitentiaires de l'Outre-Mer Unité opérationnelle de Nouvelle-Calédonie B.P. 491 2 rue du capitaine bois 98845 NOUMEA Cedex Objet de la modification : Durée du Marché q M.A.P.A. 2025 N°0012 Lot n°1 : articles d’hygiène, de nettoyage, de produits d’entretien et emballage alimentaires pour la cuisine Lot n°2 : barquettes jetables en aluminium à usage alimentaire Lot N°3 : articles d’hygiène, de nettoyage, de vaisselle, de consommable jetables et de produits spécifiques pour l’administration Lot N°4 : articles d’hygiène, de nettoyage, de vaisselle, de consommable jetables et de produits spécifiques pour la population pénale Marché fractionné à bons de commande, conclus pour une période allant du 1er janvier 2026 au 31 décembre 2030. La durée du marché",
       "reference": "0012",
@@ -16638,7 +16847,7 @@
       "title": "Appel public à concurrence pour les marchés d'alimentation et d'hygiène du centre pénitentiaire",
       "url": "https://www.nouvelle-caledonie.gouv.fr/Publications/Marches-publics/Appel-public-a-concurrence-pour-les-marches-d-alimentation-et-d-hygiene-du-centre-penitentiaire",
       "firstSeen": "2026-10-08T09:12:50.881Z",
-      "lastSeen": "2026-12-02T04:45:32.182Z",
+      "lastSeen": "2026-12-03T05:20:40.548Z",
       "seed": true,
       "summary": "Appel public à concurrence pour les marchés d'alimentation et d'hygiène du centre pénitentiaire Mis à jour le 17/11/2025 AVIS D'APPEL PUBLIC A CONCURRENCE Pour les marchés d’alimentation et d’hygiène du Centre Pénitentiaire de Nouméa et du Centre de Détention de Koné (2026 -2027) Identification de l’organisme qui passe les marchés : Ministère de la Justice Mission des services pénitentiaires de l'Outre-Mer Unité opérationnelle de Nouvelle-Calédonie B.P. 491 2 rue du capitaine bois 98845 NOUMEA Cedex Objet, numéros des marchés et décomposition en lots : Les marchés d’alimentation et d’hygiène se composent des lots suivants : - M.A.P.A. 2025 N°0003 : Fourniture de produits boulangerie pour l’administration - M.A.P.A. 2025 N°0004 Lot n°1 : fruits et légumes frais pour l’administration Lot n°2 : produits frais de 4éme gamme pour l’administration Lot n°3 : produits frais 5 ème gamme pour l’administration - M.A.P.A. 2025 N°0008 Lot n°1 : produits d’épicerie pour l’administration Lot n°2 : produits de petit déjeuner pour l’administration - M.A.P.A. 2025 N°0001 Lot n°1 : desserts lactés, fromages beurre et crème fraîche réfrigérés pour l’administration - M.A.P.A. 2025 N°0010 Lot n°1 : prod",
       "reference": "0003",
@@ -16782,7 +16991,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/2025-11/15289%20DDP-SDD_Communiqu%C3%A9%20attribution_DSP%20ELECT_Z1.pdf",
       "publishedAt": "2025-11-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -16793,7 +17002,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/2025-11/15290%20DDP-SDD_Communiqu%C3%A9%20%20attribution_DSP%20ELECT%20Z2.pdf",
       "publishedAt": "2025-11-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -16911,7 +17120,7 @@
         "Développement des entreprises"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -16922,7 +17131,7 @@
       "reference": "2025/HC988",
       "url": "https://www.nouvelle-caledonie.gouv.fr/Publications/Marches-publics/Avis-d-appel-a-la-concurrence-n-2025-HC988-entretien-des-espaces-verts",
       "firstSeen": "2026-10-08T09:12:50.881Z",
-      "lastSeen": "2026-12-02T04:45:32.182Z",
+      "lastSeen": "2026-12-03T05:20:40.548Z",
       "seed": true,
       "summary": "Avis d'appel à la concurrence n°2025/HC988 entretien des espaces verts Mis à jour le 10/10/2025 1 – Identification de l’organisme qui passe le marché : HAUT-COMMISSARIAT de la République en Nouvelle-Calédonie 1, avenue du Maréchal Foch BP C5 98844 NOUMEA CEDEX 2 – Mode de passation : Marché de fournitures et de services passé sous la forme d’un appel d’offres ouvert 3 – Objet du marché : Prestations d’entretien des espaces verts du Haut-commissariat de la République en Nouvelle-Calédonie et de la Direction territoriale de la Police Nationale de Nouvelle-Calédonie. 4 – Modalités d’obtention du dossier : Les candidats doivent retirer le dossier de consultation des opérateurs économiques (DCOE) dès parution de cet avis, par voie électronique sur PLACE à l’adresse : https://www.marches-publics.gouv.fr 5 – Présentation des offres : Les entreprises devront présenter un dossier complet tel que décrit au règlement de la consultation. 6 – Réception des offres : Les offres doivent être transmises par voie électronique sur la plateforme des achats de l’Etat (PLACE) à l’adresse suivante : https://www.marches-publics.gouv.fr selon les conditions fixées au règlement de la consultation. 7 – Date",
       "publishedAt": "2025-10-10T00:00:00+11:00"
@@ -16999,7 +17208,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/2025-09/10918%20DDP-SDD_Communiqu%C3%A9_attribution_M.25T12.pdf",
       "publishedAt": "2025-09-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -17010,7 +17219,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/2025-09/10919%20DDP-SDD_Communique_attribution_M.25T34.pdf",
       "publishedAt": "2025-09-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -17034,7 +17243,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/2025-08/DVEA-SRE_Com%20attribution_Fournitures%20scolaires.docx.pdf",
       "publishedAt": "2025-08-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -17100,7 +17309,7 @@
         "Égalité des genres et des droits interfamiliaux"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -17168,7 +17377,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -17182,7 +17391,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -17193,7 +17402,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/2025-07/7959%20DDP-SDD_Communiqu%C3%A9%20attribution_M.25T12_sign%C3%A9_0.pdf",
       "publishedAt": "2025-07-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -17204,7 +17413,7 @@
       "url": "https://ctb.gov.vu/en/tenders-category/221-construction-works-of-the-mfem-malampa-office-extension-building-lakatoro-malekula-malampa-province",
       "publishedAt": "2025-06-19T22:24:28.000Z",
       "firstSeen": "2026-10-08T09:13:15.494Z",
-      "lastSeen": "2026-12-02T04:47:51.356Z",
+      "lastSeen": "2026-12-03T05:23:53.562Z",
       "seed": true
     },
     {
@@ -17267,7 +17476,7 @@
       "url": "https://ctb.gov.vu/en/tenders-category/220-routine-maintenance-by-vegetation-control-tree-pruning-and-drainage-clearance-3-cycle-of-cemetry-to-port-olry-and-airport-junction-to-teproma-67-8km-santo-sanma-province",
       "publishedAt": "2025-06-03T03:48:18.000Z",
       "firstSeen": "2026-10-08T09:13:15.494Z",
-      "lastSeen": "2026-12-02T04:47:51.356Z",
+      "lastSeen": "2026-12-03T05:23:53.562Z",
       "seed": true
     },
     {
@@ -17278,7 +17487,7 @@
       "url": "https://ctb.gov.vu/en/tenders-category/219-construction-of-new-pwd-malampa-office-building-at-lakatoro-malekula-malampa-province",
       "publishedAt": "2025-06-03T03:34:45.000Z",
       "firstSeen": "2026-10-08T09:13:15.494Z",
-      "lastSeen": "2026-12-02T04:47:51.356Z",
+      "lastSeen": "2026-12-03T05:23:53.562Z",
       "seed": true
     },
     {
@@ -17293,7 +17502,7 @@
         "Procurements"
       ],
       "firstSeen": "2026-10-08T09:13:15.736Z",
-      "lastSeen": "2026-12-02T04:47:52.626Z",
+      "lastSeen": "2026-12-03T05:23:54.498Z",
       "seed": true
     },
     {
@@ -17304,7 +17513,7 @@
       "url": "https://ctb.gov.vu/en/tenders-category/218-routine-maintenance-of-tagabe-rbd-korman-roundabout-efate-ring-road-115km-efate",
       "publishedAt": "2025-05-21T00:06:00.000Z",
       "firstSeen": "2026-10-08T09:13:15.494Z",
-      "lastSeen": "2026-12-02T04:47:51.356Z",
+      "lastSeen": "2026-12-03T05:23:53.562Z",
       "seed": true
     },
     {
@@ -17315,7 +17524,7 @@
       "url": "https://ctb.gov.vu/en/tenders-category/217-design-and-build-sea-front-cruise-tender-boat-access-project",
       "publishedAt": "2025-05-20T21:36:45.000Z",
       "firstSeen": "2026-10-08T09:13:15.494Z",
-      "lastSeen": "2026-12-02T04:47:51.356Z",
+      "lastSeen": "2026-12-03T05:23:53.562Z",
       "seed": true
     },
     {
@@ -17329,7 +17538,7 @@
         "Égalité des genres et des droits interfamiliaux"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-02T04:46:18.821Z",
+      "lastSeen": "2026-12-03T05:21:33.646Z",
       "seed": true
     },
     {
@@ -17340,7 +17549,7 @@
       "url": "https://ctb.gov.vu/en/tenders-category/216-construction-of-frc-pavement-280m-length-5m-wide-drainage-and-retaining-wall-at-kings-cross-on-manuapen-to-lowanialu-hilltop-road-yasur-volcano-to-lawanialu-hill-top-section-in-tanna-island",
       "publishedAt": "2025-04-14T04:26:32.000Z",
       "firstSeen": "2026-10-08T09:13:15.494Z",
-      "lastSeen": "2026-12-02T04:47:51.356Z",
+      "lastSeen": "2026-12-03T05:23:53.562Z",
       "seed": true
     },
     {
@@ -17403,7 +17612,7 @@
       "url": "https://ctb.gov.vu/en/tenders-category/214-construction-of-steel-reinforced-concrete-cross-drainage-structures-culverts-and-drifts-at-utche-to-umetch-road-aneityum-island-tafea-province",
       "publishedAt": "2025-01-29T23:39:48.000Z",
       "firstSeen": "2026-10-08T09:13:15.494Z",
-      "lastSeen": "2026-12-02T04:47:51.356Z",
+      "lastSeen": "2026-12-03T05:23:53.562Z",
       "seed": true
     },
     {
@@ -17414,7 +17623,7 @@
       "url": "https://ctb.gov.vu/en/tenders-category/213-construction-of-400m-fibre-reinforced-concrete-pavement-classhill-to-kovu-junction-road-santo-sanma-province",
       "publishedAt": "2025-01-29T23:12:25.000Z",
       "firstSeen": "2026-10-08T09:13:15.494Z",
-      "lastSeen": "2026-12-02T04:47:51.356Z",
+      "lastSeen": "2026-12-03T05:23:53.562Z",
       "seed": true
     },
     {
@@ -17476,7 +17685,7 @@
       "url": "https://ctb.gov.vu/en/tenders-category/210-construction-of-450-frc-pavement-cemetery-to-hydro-junction-monix-hill-segment-2-santo-island-sanma-province",
       "publishedAt": "2024-09-23T04:10:18.000Z",
       "firstSeen": "2026-10-08T09:13:15.494Z",
-      "lastSeen": "2026-12-02T04:47:51.356Z",
+      "lastSeen": "2026-12-03T05:23:53.562Z",
       "seed": true
     },
     {
@@ -17487,7 +17696,7 @@
       "url": "https://ctb.gov.vu/en/tenders-category/209-construction-of-the-new-extension-for-the-department-of-ports-and-harbour-office-building-main-wharf-port-vila",
       "publishedAt": "2024-09-20T05:24:54.000Z",
       "firstSeen": "2026-10-08T09:13:15.494Z",
-      "lastSeen": "2026-12-02T04:47:51.356Z",
+      "lastSeen": "2026-12-03T05:23:53.562Z",
       "seed": true
     },
     {
@@ -17895,7 +18104,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/datocms/1730844345-1685-ddp-sdd_communique-attribution_m-23t42_batitech.pdf",
       "publishedAt": "2024-01-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -17919,7 +18128,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/datocms/1730847090-1658-ddp-cmgt_communique-attribution_m-23e50_pru-do.pdf",
       "publishedAt": "2024-01-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -17930,7 +18139,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/datocms/1720654225-1114-ddp-scv_communique-attrib_m-24t03_gag-refect-pjr-bbsg-24-ok-rr.pdf",
       "publishedAt": "2024-01-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -17941,7 +18150,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/datocms/1712802389-623-ddp-sep_com-attribution_m-23t52_mtt_okbt.pdf",
       "publishedAt": "2024-01-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -17965,7 +18174,7 @@
       "url": "https://www.ville-dumbea.nc/sites/default/files/datocms/1708296502-246-ddp-sep-attribution-mmt-ecole-et-bat_m-23s46_23s47_23s48_23s53.pdf",
       "publishedAt": "2024-01-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:59.579Z",
-      "lastSeen": "2026-12-02T04:47:00.804Z",
+      "lastSeen": "2026-12-03T05:22:15.280Z",
       "seed": true
     },
     {
@@ -18538,7 +18747,7 @@
       "url": "https://www.koohne.nc/nouveaux-marches-fer-2022-et-2023/",
       "publishedAt": "2023-01-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:00.240Z",
-      "lastSeen": "2026-12-02T04:47:01.947Z",
+      "lastSeen": "2026-12-03T05:22:18.169Z",
       "seed": true,
       "updatedAt": "2026-10-08T23:48:14.104Z",
       "history": [
@@ -19411,7 +19620,7 @@
       "url": "https://www.koohne.nc/hta-bta-habitations-a-la-tribu-de-neami-fer-2022/",
       "publishedAt": "2022-01-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:13:00.240Z",
-      "lastSeen": "2026-12-02T04:47:01.947Z",
+      "lastSeen": "2026-12-03T05:22:18.169Z",
       "seed": true,
       "updatedAt": "2026-10-08T23:48:14.104Z",
       "history": [
