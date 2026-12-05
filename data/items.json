@@ -36,6 +36,64 @@
   },
   "items": [
     {
+      "id": "lexpol-marches:4cd115509b347e47",
+      "sourceId": "lexpol-marches",
+      "kind": "consultation",
+      "title": "Travaux de réhabilitation de la salle omnisport du complexe sportif Boris Leontieff en vue des jeux du pacifique de 2027",
+      "summary": "VILLE DE ARUE - Travaux de réhabilitation de la salle omnisport du complexe sportif Boris Leontieff en vue des jeux du pacifique de 2027 - Date de remise de l'offre 31/12/2026 04/12/2026 Voir l'annonce >",
+      "buyer": "VILLE DE ARUE",
+      "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=318944&rech=0&page=1",
+      "deadline": "2026-12-31T00:00:00+11:00",
+      "firstSeen": "2026-12-05T14:34:50.675Z",
+      "lastSeen": "2026-12-05T14:34:50.675Z"
+    },
+    {
+      "id": "lexpol-marches:9b50351f8338c184",
+      "sourceId": "lexpol-marches",
+      "kind": "consultation",
+      "title": "Prestation de conservation des documents comptables",
+      "summary": "DIRECTION DU BUDGET ET DES FINANCES - Prestation de conservation des documents comptables - Date de remise de l'offre 30/12/2026 04/12/2026 Voir l'annonce >",
+      "buyer": "DIRECTION DU BUDGET ET DES FINANCES",
+      "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=319488&rech=0&page=1",
+      "deadline": "2026-12-30T00:00:00+11:00",
+      "firstSeen": "2026-12-05T14:34:50.675Z",
+      "lastSeen": "2026-12-05T14:34:50.675Z"
+    },
+    {
+      "id": "lexpol-marches:58994cd8e486e055",
+      "sourceId": "lexpol-marches",
+      "kind": "consultation",
+      "title": "Maîtrise d'œuvre relative à la restructuration du service des urgences de l'hôpital de Moorea.",
+      "summary": "DIRECTION DE LA SANTÉ PUBLIQUE (DSP) - Maîtrise d'œuvre relative à la restructuration du service des urgences de l'hôpital de Moorea. - Date de remise de l'offre 28/12/2026 04/12/2026 Voir l'annonce >",
+      "buyer": "DIRECTION DE LA SANTÉ PUBLIQUE (DSP)",
+      "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=319694&rech=0&page=1",
+      "deadline": "2026-12-28T00:00:00+11:00",
+      "firstSeen": "2026-12-05T14:34:50.675Z",
+      "lastSeen": "2026-12-05T14:34:50.675Z"
+    },
+    {
+      "id": "lexpol-marches:dee52ee5839a78a9",
+      "sourceId": "lexpol-marches",
+      "kind": "consultation",
+      "title": "Réalisation d'examens de biologie médicale de dépistage néonatal (16 maladies), comprenant la fourniture des cartons-buvards et des brochures d'information destinées aux parents, pour le compte de",
+      "summary": "DIRECTION DE LA SANTÉ - Réalisation d'examens de biologie médicale de dépistage néonatal (16 maladies), comprenant la fourniture des cartons-buvards et des brochures d'information destinées aux parents, pour le compte de la Direction de la santé de Polynésie française - Date de remise de l'offre 04/01/2027 04/12/2026 Voir l'annonce >",
+      "buyer": "DIRECTION DE LA SANTÉ",
+      "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=319695&rech=0&page=1",
+      "deadline": "2027-01-04T00:00:00+11:00",
+      "firstSeen": "2026-12-05T14:34:50.675Z",
+      "lastSeen": "2026-12-05T14:34:50.675Z"
+    },
+    {
+      "id": "lexpol-marches:a07d5d2399ff1dce",
+      "sourceId": "lexpol-marches",
+      "kind": "consultation",
+      "title": "Commune de Papeete - Avis d'attribution - ACQUISITION ET LIVRAISON DE VÉHICULES, ENGINS ET ÉQUIPEMENTS NEUFS POUR LES SERVICES DE LA COMMUNE DE PAPEETE 04/12/2026",
+      "summary": "Commune de Papeete - Avis d'attribution - ACQUISITION ET LIVRAISON DE VÉHICULES, ENGINS ET ÉQUIPEMENTS NEUFS POUR LES SERVICES DE LA COMMUNE DE PAPEETE 04/12/2026 Voir l'annonce >",
+      "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=319235&rech=0&page=1",
+      "firstSeen": "2026-12-05T14:34:50.675Z",
+      "lastSeen": "2026-12-05T14:34:50.675Z"
+    },
+    {
       "id": "lexpol-marches:66de94cdbf563df2",
       "sourceId": "lexpol-marches",
       "kind": "consultation",
