@@ -36,6 +36,16 @@
   },
   "items": [
     {
+      "id": "province-sud-avis:66d703733e0c1fae",
+      "sourceId": "province-sud-avis",
+      "kind": "attribution",
+      "title": "Avis d’attribution de marché public DAEM, mois de novembre 2026",
+      "url": "https://www.province-sud.nc/aops/aa/daem-202611/",
+      "publishedAt": "2026-12-15T00:00:00+11:00",
+      "firstSeen": "2026-12-07T15:51:12.425Z",
+      "lastSeen": "2026-12-07T15:51:12.425Z"
+    },
+    {
       "id": "cps-appels-offres:deaa3fcf93356aff",
       "sourceId": "cps-appels-offres",
       "kind": "consultation",
@@ -90,6 +100,77 @@
       ],
       "firstSeen": "2026-12-06T21:58:44.048Z",
       "lastSeen": "2026-12-07T03:39:10.031Z"
+    },
+    {
+      "id": "fiaf:5a5eda0650e86c31",
+      "sourceId": "fiaf",
+      "kind": "consultation",
+      "title": "Secteur INDUSTRIE – 2e consultation",
+      "summary": "Le FIAF lance une deuxième consultation pour pour la mise en œuvre d'une formation en automatisme et maintenance des systèmes industriels connectés.",
+      "url": "https://www.fiaf.nc/prestataires-de-formation/acces-a-l-espace-consultations/693-secteur-industrie-2e-consultation",
+      "publishedAt": "2026-12-06T14:29:53.000Z",
+      "tags": [
+        "Consultations"
+      ],
+      "firstSeen": "2026-12-07T15:50:19.697Z",
+      "lastSeen": "2026-12-07T15:50:19.697Z"
+    },
+    {
+      "id": "marches-publics-etat:g6l-3116667",
+      "sourceId": "marches-publics-etat",
+      "kind": "consultation",
+      "title": "Accord-cadre à bons de commande en vue de fournitures de matériaux pour la réhabilitation d’habitations insalubres sur l’île de",
+      "summary": "Accord-cadre à bons de commande en vue de fournitures de matériaux pour la réhabilitation d’habitations insalubres sur l’île de Wallis",
+      "reference": "2026-T-AO-98-TP",
+      "buyer": "Ministère de l'Intérieur",
+      "location": "(986) Wallis-et-Futuna, Wallis et Futuna",
+      "nature": "Fournitures",
+      "procedure": "Appel d'offres ouvert",
+      "procedureCode": "AOO",
+      "url": "https://www.marches-publics.gouv.fr/app.php/entreprise/consultation/3116667?orgAcronyme=g6l",
+      "publishedAt": "2026-12-07T00:00:00+11:00",
+      "deadline": "2027-01-26T00:30:00+11:00",
+      "lots": 6,
+      "firstSeen": "2026-12-07T15:52:18.839Z",
+      "lastSeen": "2026-12-07T15:52:18.839Z"
+    },
+    {
+      "id": "marchespublics-nc:h5j-3605",
+      "sourceId": "marchespublics-nc",
+      "kind": "consultation",
+      "title": "LAP 31 MAITRISE D’OEUVRE POUR LA CONSTRUCTION D’UN NOUVEAU RESTAURANT SCOLAIRE ET D’UN NOUVEL INTERNAT AU LYCEE LAPEROUSE",
+      "summary": "La Nouvelle-Calédonie, acheteur public, lance un appel d'offres ouvert concernant :\nMaitrise d’œuvre pour la construction d’un nouveau restaurant scolaire et d’un nouvel internat au lycée Lapérouse à Nouméa\nLe dossier de consultation peut être téléchargé en ligne depuis la plateforme de dématérialisation des marchés publics de la Nouvelle-Calédonie, à l’adresse : www.marchespublics.nc.\nUne visite des lieux est organisée par l’acheteur public dans les conditions précisées à l’article 2.13 du règlement de la consultation, aux date, heure et lieux suivants :\nMardi 15 décembre 2026 à 14 h 00 – GMT+11 (heure de Nouvelle-Calédonie).\nLieu de rendez-vous : Restaurant scolaire du lycée Lapérouse\nLes soumissions uniquement sous forme électronique devront être déposées sur la plateforme de dématérialisation identifiée ci-dessus, avant le : Mercredi 13 janvier 2027 à 11 h 00 – GMT+11 (heure de Nouvelle-Calédonie).",
+      "reference": "LAP31_MOE_REST_INT_LYC_LAPEROUSE",
+      "buyer": "Gouvernement de la Nouvelle-Calédonie",
+      "buyerLocation": "Nouméa",
+      "location": "Province Sud",
+      "nature": "Services",
+      "procedure": "Appel d'offres ouvert",
+      "procedureCode": "AOO",
+      "url": "https://portail.marchespublics.nc/entreprise/consultation/3605?orgAcronyme=h5j",
+      "publishedAt": "2026-12-07T00:00:00+11:00",
+      "deadline": "2027-01-13T11:00:00+11:00",
+      "firstSeen": "2026-12-07T15:50:08.171Z",
+      "lastSeen": "2026-12-07T15:50:08.171Z"
+    },
+    {
+      "id": "marchespublics-nc:g3h-3604",
+      "sourceId": "marchespublics-nc",
+      "kind": "consultation",
+      "title": "Gardiennage de la Ville de Dumbéa 2027",
+      "summary": "La consultation a pour objet le gardiennage de la Ville de Dumbéa pour l'année 2027.\nil sera effectué par un agent de sécurité des sites de manifestations organisés par la ville de Dumbéa, Ouverture et Fermeture du site de la plage de Nouré",
+      "reference": "CS_74",
+      "buyer": "Ville de Dumbéa",
+      "buyerLocation": "Dumbéa",
+      "location": "Province Sud",
+      "nature": "Services",
+      "procedure": "Appel d'offres ouvert",
+      "procedureCode": "AOO",
+      "url": "https://portail.marchespublics.nc/entreprise/consultation/3604?orgAcronyme=g3h",
+      "publishedAt": "2026-12-07T00:00:00+11:00",
+      "deadline": "2026-12-18T12:00:00+11:00",
+      "firstSeen": "2026-12-07T15:50:08.171Z",
+      "lastSeen": "2026-12-07T15:50:08.171Z"
     },
     {
       "id": "lnc-legales:385a53ebe756571a",
@@ -2122,7 +2203,9 @@
       "publishedAt": "2026-11-23T00:00:00+11:00",
       "deadline": "2026-12-07T15:00:00+11:00",
       "firstSeen": "2026-11-23T07:54:50.395Z",
-      "lastSeen": "2026-12-07T03:38:56.992Z"
+      "lastSeen": "2026-12-07T03:38:56.992Z",
+      "gone": true,
+      "goneAt": "2026-12-07T15:50:08.171Z"
     },
     {
       "id": "lnc-legales:04e88c4077d661cf",
@@ -3522,7 +3605,9 @@
       "publishedAt": "2026-11-13T00:00:00+11:00",
       "deadline": "2026-12-07T15:00:00+11:00",
       "firstSeen": "2026-11-13T11:46:20.594Z",
-      "lastSeen": "2026-12-07T03:38:56.992Z"
+      "lastSeen": "2026-12-07T03:38:56.992Z",
+      "gone": true,
+      "goneAt": "2026-12-07T15:50:08.171Z"
     },
     {
       "id": "marchespublics-nc:f4g-3552",
