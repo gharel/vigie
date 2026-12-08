@@ -1,0 +1,4 @@
+# Faux positifs de gitleaks relus le 8 décembre 2026 : clés de contenu des annonces relevées, pas des secrets.
+# Une ligne par trouvaille : commit:fichier:règle:ligne.
+0e920aa34616a635336eacd9787a02d76deeb9a8:data/relais/haut-commissariat-nc.json:generic-api-key:45
+9db6954f567c99a5e7e536b8673550e507404f1f:data/snapshots/lnc-legales.json:generic-api-key:2
