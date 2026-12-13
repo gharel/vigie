@@ -46,6 +46,19 @@
       "lastSeen": "2026-12-13T01:22:28.319Z"
     },
     {
+      "id": "lnc-legales:da075203cc6fde6a",
+      "sourceId": "lnc-legales",
+      "kind": "consultation",
+      "title": "Zone d'Aménagement Concerté PANDA",
+      "summary": "Zone d'Aménagement Concerté PANDA TRAVAUX DE VIABILISATION DE LA TRANCHE 3.1 \"Plaine ADAM\" DE LA ZAC PANDA La SOCIETE D'EQUIPEMENT DE LA NOUVELLE CALEDONIE – SECAL, concessionnaire de la province Sud pour l'aménagement de la ZAC PANDA, informe les entreprises qu'elle lance un appel d'offres ouvert pour la réalisation des travaux de viabilisation de la tranche 3.1 \"Plaine ADAM\" de la Zac Panda. 1. Objet de la consultation : Travaux de viabilisation de la tranche 3.1 \"Plaine ADAM\", dans le cadre de l'opération \"ZAC PANDA\" située sur la commune de DUMBÉA. 2. Dossier d'appel d'offres : Le dossier de consultation des entreprises est disponible en version informatique sur simple demande à : amenagement@secal.nc 3. Date limite de réception des offres : Les offres devront être déposées selon les modalités du RPAO contre récépissé ou adressées en recommandé avec accusé de réception à la SECAL - 40 rue Félix Trombe – Koutio – Dumbéa – BP 2517 – 98846 Nouméa Cedex avant le : JEUDI 28 JANVIER 2027 À 15H30",
+      "buyer": "...",
+      "url": "https://legales.lnc.nc/annonce/secal-14-12-2026-32682",
+      "publishedAt": "2026-12-14T00:00:00+11:00",
+      "deadline": "2027-01-28T15:30:00+11:00",
+      "firstSeen": "2026-12-13T14:42:53.003Z",
+      "lastSeen": "2026-12-13T14:42:53.003Z"
+    },
+    {
       "id": "lexpol-marches:4a3499f743f79c9b",
       "sourceId": "lexpol-marches",
       "kind": "consultation",
@@ -133,7 +146,7 @@
       "publishedAt": "2026-12-11T03:22:15.000Z",
       "deadline": "2027-02-08T12:00:00.000Z",
       "firstSeen": "2026-12-11T16:38:17.817Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:c9051916c4ed4f1b",
@@ -148,7 +161,7 @@
       "publishedAt": "2026-12-11T03:10:56.000Z",
       "deadline": "2027-01-03T12:00:00.000Z",
       "firstSeen": "2026-12-11T16:38:17.817Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "lexpol-marches:e42a6c51369a14c2",
@@ -789,7 +802,7 @@
       "publishedAt": "2026-12-08T03:41:08.000Z",
       "deadline": "2027-01-04T12:00:00.000Z",
       "firstSeen": "2026-12-08T05:12:48.319Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "lnc-legales:cd4076cad1c30171",
@@ -929,7 +942,7 @@
       "publishedAt": "2026-12-07T03:00:26.000Z",
       "deadline": "2027-01-17T12:00:00.000Z",
       "firstSeen": "2026-12-07T03:41:03.598Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:2526b23b05cbd4cc",
@@ -944,7 +957,7 @@
       "publishedAt": "2026-12-07T00:26:42.000Z",
       "deadline": "2027-01-24T12:00:00.000Z",
       "firstSeen": "2026-12-07T03:41:03.598Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "sic:4cc94c622ebb47da",
@@ -1330,7 +1343,7 @@
       "publishedAt": "2026-12-04T03:34:49.000Z",
       "deadline": "2026-12-12T12:00:00.000Z",
       "firstSeen": "2026-12-04T06:12:48.131Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:5130b0182c39b32c",
@@ -1345,7 +1358,7 @@
       "publishedAt": "2026-12-04T02:52:52.000Z",
       "deadline": "2027-01-31T12:00:00.000Z",
       "firstSeen": "2026-12-04T06:12:48.131Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "lnc-legales:2eb3bb88d65ba674",
@@ -1494,7 +1507,7 @@
       "publishedAt": "2026-12-03T00:51:08.000Z",
       "deadline": "2026-12-17T12:00:00.000Z",
       "firstSeen": "2026-12-03T05:23:59.692Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:add25f0ed41df276",
@@ -1509,7 +1522,7 @@
       "publishedAt": "2026-12-03T00:37:29.000Z",
       "deadline": "2026-12-17T12:00:00.000Z",
       "firstSeen": "2026-12-03T05:23:59.692Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "province-nord:8896fb916bb07878",
@@ -1655,7 +1668,7 @@
       "publishedAt": "2026-12-02T04:12:21.000Z",
       "deadline": "2026-12-16T12:00:00.000Z",
       "firstSeen": "2026-12-02T04:47:59.181Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:c3ee00a72f65de9a",
@@ -1670,7 +1683,7 @@
       "publishedAt": "2026-12-02T04:02:40.000Z",
       "deadline": "2026-12-13T12:00:00.000Z",
       "firstSeen": "2026-12-02T04:47:59.181Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:5c60a6ba4938fa27",
@@ -1685,7 +1698,7 @@
       "publishedAt": "2026-12-01T22:15:27.000Z",
       "deadline": "2026-12-22T12:00:00.000Z",
       "firstSeen": "2026-12-02T04:47:59.181Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:3494aacd9321b186",
@@ -1700,7 +1713,7 @@
       "publishedAt": "2026-12-01T21:33:22.000Z",
       "deadline": "2026-12-07T12:00:00.000Z",
       "firstSeen": "2026-12-02T04:47:59.181Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "lnc-legales:41cf3c0023c18d48",
@@ -1989,7 +2002,7 @@
       "publishedAt": "2026-12-01T04:45:07.000Z",
       "deadline": "2026-12-15T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:816e9a02a3babb31",
@@ -2004,7 +2017,7 @@
       "publishedAt": "2026-12-01T04:45:07.000Z",
       "deadline": "2026-12-15T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:b6afa55c9e331fcb",
@@ -2019,7 +2032,7 @@
       "publishedAt": "2026-12-01T04:35:29.000Z",
       "deadline": "2026-12-15T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:cfbd2b3f2b82b938",
@@ -2034,7 +2047,7 @@
       "publishedAt": "2026-12-01T04:25:50.000Z",
       "deadline": "2026-12-15T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:fb0790575ffee5ce",
@@ -2049,7 +2062,7 @@
       "publishedAt": "2026-12-01T04:11:01.000Z",
       "deadline": "2026-12-15T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:491f1e695dd01bc3",
@@ -2064,7 +2077,7 @@
       "publishedAt": "2026-12-01T03:52:24.000Z",
       "deadline": "2027-01-10T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:e4797b007af4c658",
@@ -2079,7 +2092,7 @@
       "publishedAt": "2026-12-01T03:16:03.000Z",
       "deadline": "2027-01-10T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:9072a1f3a25bffb8",
@@ -2094,7 +2107,7 @@
       "publishedAt": "2026-12-01T02:33:20.000Z",
       "deadline": "2026-12-23T12:00:00.000Z",
       "firstSeen": "2026-12-01T07:08:00.453Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "lnc-legales:41fbb1ba07933389",
@@ -2455,7 +2468,7 @@
       "publishedAt": "2026-11-27T02:55:22.000Z",
       "deadline": "2026-12-11T12:00:00.000Z",
       "firstSeen": "2026-11-27T05:14:08.216Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:507bafe76ed170eb",
@@ -2470,7 +2483,7 @@
       "publishedAt": "2026-11-27T02:22:49.000Z",
       "deadline": "2026-12-13T12:00:00.000Z",
       "firstSeen": "2026-11-27T05:14:08.216Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "province-nord:92942d798230d66b",
@@ -2680,7 +2693,7 @@
       "publishedAt": "2026-11-26T00:09:41.000Z",
       "deadline": "2026-12-17T12:00:00.000Z",
       "firstSeen": "2026-11-26T02:59:21.002Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "lnc-legales:ce61729b0399ce7a",
@@ -2956,7 +2969,7 @@
       "publishedAt": "2026-11-23T21:19:01.000Z",
       "deadline": "2026-12-03T12:00:00.000Z",
       "firstSeen": "2026-11-24T05:25:31.035Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "lnc-legales:36a8d415fb24f7af",
@@ -6981,7 +6994,7 @@
       "publishedAt": "2026-10-30T03:23:39.000Z",
       "deadline": "2026-12-13T12:00:00.000Z",
       "firstSeen": "2026-10-30T08:00:24.640Z",
-      "lastSeen": "2026-12-12T08:54:23.941Z"
+      "lastSeen": "2026-12-13T14:44:49.021Z"
     },
     {
       "id": "cps-appels-offres:a48c1c53bc3c429c",
@@ -12628,28 +12641,6 @@
           "field": "title",
           "from": "Direction de l'Enseignement, de la Formation, de l'Insertion et de la Jeunesse",
           "to": "Appui individualisé à la consolidation du proje..."
-        }
-      ]
-    },
-    {
-      "id": "lnc-legales:0bc8f9387774f56b",
-      "sourceId": "lnc-legales",
-      "kind": "consultation",
-      "title": "Madame le Maire de la ville du Mont-Dore, maître de l'ouvrage, informe Mesdames et Messieurs les entrepreneurs qu’un appel d'off...",
-      "summary": "Appels d’offres , publié dans Marchés publics le 07/10/2026 Ville du Mont-Dore Appel d'offres&nbsp; VILLE DU MONT-DORE&nbsp; AVIS D’APPEL D’OFFRES&nbsp; Madame le Maire de la ville du Mont-Dore, maître de l'ouvrage, informe Mesdames et Messieurs les entrepreneurs qu’un ... Lire la suite",
-      "url": "https://legales.lnc.nc/annonce/ville-du-mont-dore-07-10-2026-30409",
-      "publishedAt": "2026-10-07T00:00:00+11:00",
-      "firstSeen": "2026-10-08T09:12:52.687Z",
-      "lastSeen": "2026-10-08T09:12:52.687Z",
-      "seed": true,
-      "buyer": "Ville du Mont-Dore",
-      "updatedAt": "2026-10-08T09:22:06.708Z",
-      "history": [
-        {
-          "at": "2026-10-08T09:22:06.708Z",
-          "field": "title",
-          "from": "Ville du Mont-Dore",
-          "to": "Madame le Maire de la ville du Mont-Dore, maître de l'ouvrage, informe Mesdames et Messieurs les entrepreneurs qu’un appel d'off..."
         }
       ]
     },
