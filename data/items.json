@@ -36,6 +36,52 @@
   },
   "items": [
     {
+      "id": "lnc-legales:7396a70594f179d9",
+      "sourceId": "lnc-legales",
+      "kind": "consultation",
+      "title": "ZONE D’AMÉNAGEMENT CONCERTÉ PANDA TRAVAUX DE VIABILISATION DE LA TRANCHE 3.1 « Plaine ADAM » DE LA ZAC PANDA",
+      "summary": "ZONE D’AMÉNAGEMENT CONCERTÉ PANDA TRAVAUX DE VIABILISATION DE LA TRANCHE 3.1 « Plaine ADAM » DE LA ZAC PANDA La SOCIETE D’EQUIPEMENT DE LA NOUVELLE CALEDONIE –...",
+      "buyer": "SOCIETE D’EQUIPEMENT DE LA NOUVELLE CALEDONIE – SECAL",
+      "url": "https://legales.lnc.nc/annonce/societe-dequipement-de-la-nouvelle-caledonie-secal-16-12-2026-32840",
+      "publishedAt": "2026-12-16T00:00:00+11:00",
+      "firstSeen": "2026-12-15T21:53:32.335Z",
+      "lastSeen": "2026-12-15T21:53:32.335Z"
+    },
+    {
+      "id": "marchespublics-nc:r8t-3622",
+      "sourceId": "marchespublics-nc",
+      "kind": "consultation",
+      "title": "Création d'une dalle et mise en place d'une toile tendue étanche à la gare maritime des îles",
+      "summary": "Création d'une dalle et mise en place d'une toile tendue étanche à la gare maritime des îles pour les bagages des passagers du BETICO",
+      "reference": "2026_PANC_GMI",
+      "buyer": "Port Autonome de la Nouvelle-Calédonie",
+      "buyerLocation": "Nouméa",
+      "location": "Province Sud",
+      "nature": "Travaux",
+      "procedure": "Procédure simplifiée",
+      "procedureCode": "SIMP",
+      "url": "https://portail.marchespublics.nc/entreprise/consultation/3622?orgAcronyme=r8t",
+      "publishedAt": "2026-12-16T00:00:00+11:00",
+      "deadline": "2027-01-11T15:00:00+11:00",
+      "firstSeen": "2026-12-15T21:53:10.005Z",
+      "lastSeen": "2026-12-15T21:53:10.005Z"
+    },
+    {
+      "id": "cps-appels-offres:44e4e58a4d95adeb",
+      "sourceId": "cps-appels-offres",
+      "kind": "consultation",
+      "title": "Marine Spatial Planning (MSP) for a Blue Pacific Economy",
+      "reference": "RFQ26-10994",
+      "location": "Palau",
+      "nature": "Services",
+      "status": "Advertised",
+      "url": "https://www.spc.int/procurement/tenders/marine-spatial-planning-msp-for-a-blue-pacific-economy",
+      "publishedAt": "2026-12-15T04:05:38.000Z",
+      "deadline": "2026-12-23T12:00:00.000Z",
+      "firstSeen": "2026-12-15T21:55:17.959Z",
+      "lastSeen": "2026-12-15T21:55:17.959Z"
+    },
+    {
       "id": "lexpol-marches:5d5106e423022774",
       "sourceId": "lexpol-marches",
       "kind": "consultation",
@@ -104,6 +150,55 @@
           "to": "Marché de prestation en conception et développement décisionnel"
         }
       ]
+    },
+    {
+      "id": "marches-publics-etat:e8r-3122252",
+      "sourceId": "marches-publics-etat",
+      "kind": "consultation",
+      "title": "Prestations d’assistance médicale, d’évacuations sanitaires médicalisées urgentes et non urgentes (EVASAN) et d’affrètement",
+      "summary": "Prestations d’assistance médicale, d’évacuations sanitaires médicalisées urgentes et non urgentes (EVASAN) et d’affrètement aérien",
+      "reference": "2026-003",
+      "buyer": "Ministère du Travail, de l'Emploi, de la Formation Professionnelle et du Dialogue Social",
+      "location": "(986) Wallis-et-Futuna, Wallis et Futuna",
+      "nature": "Services",
+      "procedure": "Appel d'offres ouvert",
+      "procedureCode": "AOO",
+      "url": "https://www.marches-publics.gouv.fr/app.php/entreprise/consultation/3122252?orgAcronyme=e8r",
+      "publishedAt": "2026-12-15T00:00:00+11:00",
+      "deadline": "2027-03-15T01:00:00+11:00",
+      "firstSeen": "2026-12-15T21:55:14.165Z",
+      "lastSeen": "2026-12-15T21:55:14.165Z"
+    },
+    {
+      "id": "ifap:bbb47a882f72c241",
+      "sourceId": "ifap",
+      "kind": "consultation",
+      "title": "Rédiger un écrit administratif : lettres et courriels",
+      "status": "20/01/2027",
+      "url": "https://www.ifap.nc/sites/default/files/2026-12/27_IDF03_CONS_0.pdf",
+      "publishedAt": "2026-12-15T00:00:00+11:00",
+      "deadline": "2027-01-20T00:00:00+11:00",
+      "firstSeen": "2026-12-15T21:53:30.956Z",
+      "lastSeen": "2026-12-15T21:53:30.956Z"
+    },
+    {
+      "id": "marchespublics-nc:t5y-3623",
+      "sourceId": "marchespublics-nc",
+      "kind": "consultation",
+      "title": "MARCHE DE TRAITEMENT DES ORDURES MENAGERES ET DES DECHETS « TOUT-VENANT » CTT SIVM SUD",
+      "summary": "Le SIVM SUD consulte les entreprises pour le traitement des ordures ménagères et des déchets \"tout-venant\" issus des déchèteries de BOULOUPARIS, BOURAIL, LA FOA et THIO.",
+      "reference": "AAO-SIVM2026-TRAITEMENTOM",
+      "buyer": "Syndicat Intercommunal à Vocation Multiple Sud",
+      "buyerLocation": "LA FOA",
+      "location": "Province Sud",
+      "nature": "Services",
+      "procedure": "Appel d'offres ouvert",
+      "procedureCode": "AOO",
+      "url": "https://portail.marchespublics.nc/entreprise/consultation/3623?orgAcronyme=t5y",
+      "publishedAt": "2026-12-15T00:00:00+11:00",
+      "deadline": "2027-01-08T13:00:00+11:00",
+      "firstSeen": "2026-12-15T21:53:10.005Z",
+      "lastSeen": "2026-12-15T21:53:10.005Z"
     },
     {
       "id": "lnc-legales:9b4e17aa71a1c94e",
@@ -2951,17 +3046,23 @@
       "procedureCode": "SIMP",
       "url": "https://portail.marchespublics.nc/entreprise/consultation/3575?orgAcronyme=h5j",
       "publishedAt": "2026-11-27T00:00:00+11:00",
-      "deadline": "2026-12-18T11:00:00+11:00",
+      "deadline": "2026-12-22T11:00:00+11:00",
       "lots": 2,
       "firstSeen": "2026-11-27T05:11:39.391Z",
       "lastSeen": "2026-12-15T02:17:29.403Z",
-      "updatedAt": "2026-12-14T05:46:30.605Z",
+      "updatedAt": "2026-12-15T21:53:10.005Z",
       "history": [
         {
           "at": "2026-12-14T05:46:30.605Z",
           "field": "deadline",
           "from": "2026-12-15T11:00:00+11:00",
           "to": "2026-12-18T11:00:00+11:00"
+        },
+        {
+          "at": "2026-12-15T21:53:10.005Z",
+          "field": "deadline",
+          "from": "2026-12-18T11:00:00+11:00",
+          "to": "2026-12-22T11:00:00+11:00"
         }
       ]
     },
@@ -4806,7 +4907,9 @@
       "publishedAt": "2026-11-16T00:00:00+11:00",
       "deadline": "2026-12-15T15:30:00+11:00",
       "firstSeen": "2026-11-16T04:09:21.843Z",
-      "lastSeen": "2026-12-15T02:17:29.403Z"
+      "lastSeen": "2026-12-15T02:17:29.403Z",
+      "gone": true,
+      "goneAt": "2026-12-15T21:53:10.005Z"
     },
     {
       "id": "lexpol-marches:ea68a6b6626abf33",
@@ -7308,7 +7411,9 @@
           "from": "2026-12-03T15:30:00+11:00",
           "to": "2026-12-15T15:30:00+11:00"
         }
-      ]
+      ],
+      "gone": true,
+      "goneAt": "2026-12-15T21:53:10.005Z"
     },
     {
       "id": "marches-publics-etat:g6l-3097232",
@@ -7367,7 +7472,9 @@
       "publishedAt": "2026-11-02T00:00:00+11:00",
       "deadline": "2026-12-15T15:30:00+11:00",
       "firstSeen": "2026-11-02T01:10:06.459Z",
-      "lastSeen": "2026-12-15T02:17:29.403Z"
+      "lastSeen": "2026-12-15T02:17:29.403Z",
+      "gone": true,
+      "goneAt": "2026-12-15T21:53:10.005Z"
     },
     {
       "id": "cps-appels-offres:aa9835cb889b2301",
@@ -12651,19 +12758,6 @@
       "lastSeen": "2026-10-12T05:55:10.972Z"
     },
     {
-      "id": "lnc-legales:d8ade754eb87fb54",
-      "sourceId": "lnc-legales",
-      "kind": "consultation",
-      "title": "Révision des deux remorques ; ALBULA et CORYPHAENA BGN Centre SBGN...",
-      "summary": "N° de Consultation : 2026/S3007 Révision des deux remorques ; ALBULA et CORYPHAENA BGN Centre SBGN...",
-      "reference": "2026/S3007",
-      "buyer": "PROVINCE NORD DDEE",
-      "url": "https://legales.lnc.nc/annonce/province-nord-ddee-direction-du-developpement-economique-et-de-lenvironnement-08-10-2026-30517",
-      "publishedAt": "2026-10-08T00:00:00+11:00",
-      "firstSeen": "2026-10-08T23:47:17.509Z",
-      "lastSeen": "2026-10-12T05:55:10.972Z"
-    },
-    {
       "id": "marches-publics-etat:g6l-3080344",
       "sourceId": "marches-publics-etat",
       "kind": "consultation",
@@ -16573,7 +16667,9 @@
           "to": "Approche clinique de l’enfant et accompagnement des équipes éducatives"
         }
       ],
-      "status": "Expirée"
+      "status": "Expirée",
+      "gone": true,
+      "goneAt": "2026-12-15T21:53:30.956Z"
     },
     {
       "id": "ifap:cef0e57322fbc7df",
