@@ -1,33 +1,4 @@
 {
-  "lastDigest": "2026-12-12",
-  "items": [
-    {
-      "id": "marchespublics-nc:p2q-3619",
-      "queuedAt": "2026-12-14T05:48:56.238Z"
-    },
-    {
-      "id": "ifap:4297bea84c7aa6cd",
-      "queuedAt": "2026-12-14T05:48:56.238Z"
-    },
-    {
-      "id": "ifap:da0901b83140bab6",
-      "queuedAt": "2026-12-14T05:48:56.238Z"
-    },
-    {
-      "id": "ifap:9c4b92150adecee1",
-      "queuedAt": "2026-12-14T05:48:56.238Z"
-    },
-    {
-      "id": "lnc-legales:c9da53559771b091",
-      "queuedAt": "2026-12-14T05:48:56.238Z"
-    },
-    {
-      "id": "lnc-legales:7d27b163961915a7",
-      "queuedAt": "2026-12-14T05:48:56.238Z"
-    },
-    {
-      "id": "ifap:bbb47a882f72c241",
-      "queuedAt": "2026-12-15T21:55:19.365Z"
-    }
-  ]
+  "lastDigest": "2026-12-16",
+  "items": []
 }
