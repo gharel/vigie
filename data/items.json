@@ -36,6 +36,21 @@
   },
   "items": [
     {
+      "id": "cps-appels-offres:c2da918d49a324d6",
+      "sourceId": "cps-appels-offres",
+      "kind": "consultation",
+      "title": "Consultancy Services to lead the Development and Implementation of the Savo Volcano Disaster Response Plan for Solomon Islands",
+      "reference": "RFQ26-11035",
+      "location": "Solomon Islands",
+      "nature": "Services",
+      "status": "Advertised",
+      "url": "https://www.spc.int/procurement/tenders/consultancy-services-to-lead-the-development-and-implementation-of-the-savo",
+      "publishedAt": "2026-12-17T02:40:36.000Z",
+      "deadline": "2027-01-13T12:00:00.000Z",
+      "firstSeen": "2026-12-17T08:40:48.995Z",
+      "lastSeen": "2026-12-17T08:40:48.995Z"
+    },
+    {
       "id": "lexpol-marches:29f4d9356a987917",
       "sourceId": "lexpol-marches",
       "kind": "consultation",
@@ -56,6 +71,37 @@
       "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=319241&rech=0&page=1",
       "firstSeen": "2026-12-17T01:30:35.083Z",
       "lastSeen": "2026-12-17T01:30:35.083Z"
+    },
+    {
+      "id": "ifap:f35b4966de1d7545",
+      "sourceId": "ifap",
+      "kind": "consultation",
+      "title": "Génie côtier et gestion intégrée raisonnée du littoral",
+      "status": "01/02/2027",
+      "url": "https://www.ifap.nc/sites/default/files/2026-12/27_STS01_CONS.pdf",
+      "publishedAt": "2026-12-17T00:00:00+11:00",
+      "deadline": "2027-02-01T00:00:00+11:00",
+      "firstSeen": "2026-12-17T08:38:51.047Z",
+      "lastSeen": "2026-12-17T08:38:51.047Z"
+    },
+    {
+      "id": "marchespublics-nc:f4g-3621",
+      "sourceId": "marchespublics-nc",
+      "kind": "consultation",
+      "title": "Solution de pilotage de la conformité RGPD",
+      "summary": "La collectivité doit tenir et démontrer sa conformité pour l'ensemble de ses directions, services et organismes rattachés.\nL'objet de la consultation vise à fournir une solution logicielle de pilotage de la conformité en matière de protection des données personnelles. Elle servira de support commun au délégué à la protection des données, aux référents des directions et, le cas échéant, à un prestataire d'accompagnement.",
+      "reference": "PSUD_SG_DPO_PILOTAGE_CONFORMITE",
+      "buyer": "Province Sud",
+      "buyerLocation": "Nouméa",
+      "location": "Province Sud",
+      "nature": "Services",
+      "procedure": "Procédure simplifiée",
+      "procedureCode": "SIMP",
+      "url": "https://portail.marchespublics.nc/entreprise/consultation/3621?orgAcronyme=f4g",
+      "publishedAt": "2026-12-17T00:00:00+11:00",
+      "deadline": "2026-12-31T12:00:00+11:00",
+      "firstSeen": "2026-12-17T08:38:32.215Z",
+      "lastSeen": "2026-12-17T08:38:32.215Z"
     },
     {
       "id": "lnc-legales:9c6540dd4555571b",
@@ -16504,7 +16550,9 @@
           "from": "26 IFAP01 CONS Assistance à maîtrise d’ouvrage pour le pojet SIMEF",
           "to": "Assistance à maîtrise d’ouvrage pour le projet SIMEF"
         }
-      ]
+      ],
+      "gone": true,
+      "goneAt": "2026-12-17T08:38:51.047Z"
     },
     {
       "id": "wallis-futuna:39f545a02e4cfa8c",
