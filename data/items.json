@@ -73,6 +73,24 @@
       "lastSeen": "2026-12-17T01:30:35.083Z"
     },
     {
+      "id": "marches-publics-etat:s2d-3123812",
+      "sourceId": "marches-publics-etat",
+      "kind": "consultation",
+      "title": "Maintien en conditions opérationnelles et contrôles règlementaires des matériels de la mission TURBO (Papeete)",
+      "summary": "Maintien en conditions opérationnelles et contrôles règlementaires des matériels de la mission TURBO (Papeete)",
+      "reference": "B26-09016-MV",
+      "buyer": "Autres organismes",
+      "location": "(987) Polynésie Française, POLYNÉSIE FRANÇAISE",
+      "nature": "Services",
+      "procedure": "Appel d'offres ouvert",
+      "procedureCode": "AOO",
+      "url": "https://www.marches-publics.gouv.fr/app.php/entreprise/consultation/3123812?orgAcronyme=s2d",
+      "publishedAt": "2026-12-17T00:00:00+11:00",
+      "deadline": "2027-01-29T16:00:00+11:00",
+      "firstSeen": "2026-12-17T15:56:27.107Z",
+      "lastSeen": "2026-12-17T15:56:27.107Z"
+    },
+    {
       "id": "ifap:f35b4966de1d7545",
       "sourceId": "ifap",
       "kind": "consultation",
