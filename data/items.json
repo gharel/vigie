@@ -36,6 +36,49 @@
   },
   "items": [
     {
+      "id": "province-nord:41bba471dab45bfa",
+      "sourceId": "province-nord",
+      "kind": "consultation",
+      "title": "Travaux de remplacement des joints de carrelage au centre aquatique à Pouembout",
+      "reference": "2026/066",
+      "buyer": "Province Nord",
+      "nature": "Travaux",
+      "status": "Ouvert",
+      "url": "https://marchespublics.province-nord.nc/sallemarche.aspx",
+      "publishedAt": "2026-12-18T16:00:00+11:00",
+      "deadline": "2027-01-12T10:30:00+11:00",
+      "firstSeen": "2026-12-18T06:49:30.287Z",
+      "lastSeen": "2026-12-18T06:49:30.287Z"
+    },
+    {
+      "id": "province-sud-appels-a-projets:cf24873498805d4e",
+      "sourceId": "province-sud-appels-a-projets",
+      "kind": "appel-a-projets",
+      "title": "1% artistique",
+      "url": "https://www.province-sud.nc/aap/art-culture/1-artistique/",
+      "publishedAt": "2026-12-18T03:15:33.000Z",
+      "tags": [
+        "Art et culture"
+      ],
+      "firstSeen": "2026-12-18T06:49:31.778Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z"
+    },
+    {
+      "id": "cps-appels-offres:8534b588764dc19c",
+      "sourceId": "cps-appels-offres",
+      "kind": "consultation",
+      "title": "Supply and delivery of 40 Solar Pumping Kits",
+      "reference": "RFQ26-11087",
+      "location": "Port Vila, Vanuatu",
+      "nature": "Goods",
+      "status": "Advertised",
+      "url": "https://www.spc.int/procurement/tenders/supply-and-delivery-of-40-solar-pumping-kits",
+      "publishedAt": "2026-12-18T02:59:20.000Z",
+      "deadline": "2026-12-28T12:00:00.000Z",
+      "firstSeen": "2026-12-18T06:50:36.914Z",
+      "lastSeen": "2026-12-18T06:50:36.914Z"
+    },
+    {
       "id": "lexpol-marches:13ec2eb86d591c14",
       "sourceId": "lexpol-marches",
       "kind": "consultation",
@@ -185,7 +228,7 @@
       "publishedAt": "2026-12-17T00:00:00+11:00",
       "deadline": "2027-01-29T16:00:00+11:00",
       "firstSeen": "2026-12-17T15:56:27.107Z",
-      "lastSeen": "2026-12-17T15:56:27.107Z"
+      "lastSeen": "2026-12-18T06:50:31.788Z"
     },
     {
       "id": "ifap:f35b4966de1d7545",
@@ -274,6 +317,22 @@
       "url": "https://lexpol.cloud.pf/LexpolAfficheAnnonceMP.php?t=322652&rech=0&page=1",
       "firstSeen": "2026-12-16T09:55:57.078Z",
       "lastSeen": "2026-12-17T01:30:35.083Z"
+    },
+    {
+      "id": "secal:f9784e35e2b80de4",
+      "sourceId": "secal",
+      "kind": "annonce",
+      "title": "RÉNOVATION GLOBALE DU COLLÈGE DE KAMERE – PHASE 3",
+      "summary": "Le présent appel d’offres a pour objet la rénovation globale du collège de Kaméré à Nouméa pour le compte de la province Sud, maître de l’ouvrage. L’opération consiste à rénover l’ensemble des bâtiments a l’exception des zones traitées en phase 1 (Salles d’études), phase 2 (Réfectoire & cuisine).\n\nLes travaux sont répartis en 15 lots définis ci-après :\n\nLot n° Libellé du lot Type de prix\n\n01A Fondations profondes BPU, DETRM\n\n01B Gros-Œuvre Forfait\n\n02 VRD Réseaux humides Forfait\n\n04 Charpente Couverture Forfait\n\n10 Peinture Forfait\n\n13A Électricité courants forts-courants faibles Forfait\n\n14 Plomberie-sanitaire Forfait\n\n15 Menuiserie aluminium Forfait\n\n16 Menuiserie bois Forfait\n\n16B Mobilier Forfait\n\n19 Revêtements sols & murs Forfait\n\n22 Cloisons – Faux-plafonds Forfait\n\n25 Espaces verts BPU, DE\n\n26 CVC Forfait\n\n27 Ascenseur Forfait",
+      "reference": "2026-22-1128",
+      "buyer": "province Sud",
+      "location": "Nouméa",
+      "nature": "Travaux",
+      "url": "https://secal.nc/wp-content/uploads/2026/12/Avis-dappel-doffres.pdf",
+      "publishedAt": "2026-12-16T00:00:00+11:00",
+      "deadline": "2027-01-28T00:00:00+11:00",
+      "firstSeen": "2026-12-18T06:49:33.641Z",
+      "lastSeen": "2026-12-18T06:49:33.641Z"
     },
     {
       "id": "lnc-legales:462866f2999d9789",
@@ -560,7 +619,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-12-16T09:55:05.845Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z"
+      "lastSeen": "2026-12-18T06:49:31.778Z"
     },
     {
       "id": "cafat-marches:67d74f8ab0747c1e",
@@ -627,7 +686,7 @@
       "publishedAt": "2026-12-15T00:00:00+11:00",
       "deadline": "2027-03-15T01:00:00+11:00",
       "firstSeen": "2026-12-15T21:55:14.165Z",
-      "lastSeen": "2026-12-17T01:30:42.811Z"
+      "lastSeen": "2026-12-18T06:50:31.788Z"
     },
     {
       "id": "ifap:bbb47a882f72c241",
@@ -725,7 +784,7 @@
       "url": "https://www.province-sud.nc/aops/aa/daem-202611/",
       "publishedAt": "2026-12-15T00:00:00+11:00",
       "firstSeen": "2026-12-07T15:51:12.425Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "lnc-legales:3b9f06956c5021cc",
@@ -1144,7 +1203,7 @@
       "deadline": "2027-01-13T22:00:00+11:00",
       "lots": 2,
       "firstSeen": "2026-12-11T16:38:13.706Z",
-      "lastSeen": "2026-12-17T01:30:42.811Z"
+      "lastSeen": "2026-12-18T06:50:31.788Z"
     },
     {
       "id": "wallis-futuna:4b510e3d19b31e69",
@@ -1672,7 +1731,7 @@
       "publishedAt": "2026-12-09T00:00:00+11:00",
       "deadline": "2027-01-05T00:00:00+11:00",
       "firstSeen": "2026-12-09T02:49:20.280Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "lnc-legales:d57232ee31dda23f",
@@ -1824,7 +1883,9 @@
       "publishedAt": "2026-12-08T00:00:00+11:00",
       "deadline": "2026-12-18T16:00:00+11:00",
       "firstSeen": "2026-12-08T05:10:01.314Z",
-      "lastSeen": "2026-12-18T00:49:41.728Z"
+      "lastSeen": "2026-12-18T00:49:41.728Z",
+      "gone": true,
+      "goneAt": "2026-12-18T06:48:27.367Z"
     },
     {
       "id": "cps-appels-offres:deaa3fcf93356aff",
@@ -1919,7 +1980,7 @@
       "publishedAt": "2026-12-07T00:00:00+11:00",
       "deadline": "2027-01-25T00:00:00+11:00",
       "firstSeen": "2026-12-08T05:11:10.975Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "province-sud-avis:2c96efc53d93f92c",
@@ -1931,7 +1992,7 @@
       "publishedAt": "2026-12-07T00:00:00+11:00",
       "deadline": "2027-01-18T00:00:00+11:00",
       "firstSeen": "2026-12-08T05:11:10.975Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "lnc-legales:b3e736e6742e3190",
@@ -1997,7 +2058,7 @@
       "deadline": "2027-01-26T00:30:00+11:00",
       "lots": 6,
       "firstSeen": "2026-12-07T15:52:18.839Z",
-      "lastSeen": "2026-12-17T01:30:42.811Z"
+      "lastSeen": "2026-12-18T06:50:31.788Z"
     },
     {
       "id": "marchespublics-nc:h5j-3605",
@@ -2035,7 +2096,9 @@
       "publishedAt": "2026-12-07T00:00:00+11:00",
       "deadline": "2026-12-18T12:00:00+11:00",
       "firstSeen": "2026-12-07T15:50:08.171Z",
-      "lastSeen": "2026-12-18T00:49:41.728Z"
+      "lastSeen": "2026-12-18T00:49:41.728Z",
+      "gone": true,
+      "goneAt": "2026-12-18T06:48:27.367Z"
     },
     {
       "id": "lnc-legales:385a53ebe756571a",
@@ -2490,7 +2553,7 @@
       "deadline": "2027-01-04T01:30:00+11:00",
       "lots": 3,
       "firstSeen": "2026-12-03T05:23:55.272Z",
-      "lastSeen": "2026-12-17T01:30:42.811Z"
+      "lastSeen": "2026-12-18T06:50:31.788Z"
     },
     {
       "id": "lexpol-marches:4dbfb09882311433",
@@ -2705,7 +2768,7 @@
       "deadline": "2027-01-04T01:30:00+11:00",
       "lots": 2,
       "firstSeen": "2026-12-02T04:47:53.682Z",
-      "lastSeen": "2026-12-17T01:30:42.811Z"
+      "lastSeen": "2026-12-18T06:50:31.788Z"
     },
     {
       "id": "lnc-legales:53b4287c5cdcb424",
@@ -3504,7 +3567,9 @@
       "publishedAt": "2026-11-27T00:00:00+11:00",
       "deadline": "2026-12-18T12:00:00+11:00",
       "firstSeen": "2026-11-27T15:21:57.841Z",
-      "lastSeen": "2026-12-18T00:49:41.728Z"
+      "lastSeen": "2026-12-18T00:49:41.728Z",
+      "gone": true,
+      "goneAt": "2026-12-18T06:48:27.367Z"
     },
     {
       "id": "marchespublics-nc:h5j-3575",
@@ -3838,7 +3903,7 @@
       "publishedAt": "2026-11-25T00:00:00+11:00",
       "deadline": "2026-12-14T00:00:00+11:00",
       "firstSeen": "2026-11-25T02:27:15.392Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "province-nord:19c88c53bbb543e5",
@@ -3988,7 +4053,7 @@
       "publishedAt": "2026-11-24T00:00:00+11:00",
       "deadline": "2026-12-18T00:00:00+11:00",
       "firstSeen": "2026-11-24T05:24:21.341Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "lnc-legales:e3ec8cf798e135df",
@@ -4039,7 +4104,9 @@
       "deadline": "2026-12-18T15:30:00+11:00",
       "lots": 2,
       "firstSeen": "2026-11-24T05:23:08.124Z",
-      "lastSeen": "2026-12-18T00:49:41.728Z"
+      "lastSeen": "2026-12-18T00:49:41.728Z",
+      "gone": true,
+      "goneAt": "2026-12-18T06:48:27.367Z"
     },
     {
       "id": "province-nord:5e9dcce302158860",
@@ -4210,7 +4277,9 @@
       "publishedAt": "2026-11-23T00:00:00+11:00",
       "deadline": "2026-12-18T16:00:00+11:00",
       "firstSeen": "2026-11-23T07:54:50.395Z",
-      "lastSeen": "2026-12-18T00:49:41.728Z"
+      "lastSeen": "2026-12-18T00:49:41.728Z",
+      "gone": true,
+      "goneAt": "2026-12-18T06:48:27.367Z"
     },
     {
       "id": "marchespublics-nc:h5j-3569",
@@ -4479,7 +4548,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-11-20T00:45:02.117Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z"
+      "lastSeen": "2026-12-18T06:49:31.778Z"
     },
     {
       "id": "province-sud-appels-a-projets:aecf4d9d794c0523",
@@ -4492,7 +4561,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-11-20T00:45:02.117Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z"
+      "lastSeen": "2026-12-18T06:49:31.778Z"
     },
     {
       "id": "wallis-futuna:44632727c60b6a09",
@@ -4694,7 +4763,7 @@
       "deadline": "2026-12-22T01:30:00+11:00",
       "lots": 7,
       "firstSeen": "2026-11-19T07:42:32.320Z",
-      "lastSeen": "2026-12-17T01:30:42.811Z"
+      "lastSeen": "2026-12-18T06:50:31.788Z"
     },
     {
       "id": "marches-publics-etat:g7h-3107212",
@@ -4855,7 +4924,7 @@
       "url": "https://www.province-sud.nc/aops/aa/daem-202610/",
       "publishedAt": "2026-11-18T00:00:00+11:00",
       "firstSeen": "2026-11-23T07:56:04.421Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "lnc-legales:4d9584b12110de38",
@@ -5950,7 +6019,7 @@
       "publishedAt": "2026-11-12T00:00:00+11:00",
       "deadline": "2026-12-04T00:00:00+11:00",
       "firstSeen": "2026-11-11T17:38:26.235Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "marchespublics-nc:f4g-3543",
@@ -6897,7 +6966,7 @@
       "publishedAt": "2026-11-06T00:00:00+11:00",
       "deadline": "2027-01-26T00:30:00+11:00",
       "firstSeen": "2026-11-06T04:35:27.878Z",
-      "lastSeen": "2026-12-17T01:30:42.811Z",
+      "lastSeen": "2026-12-18T06:50:31.788Z",
       "updatedAt": "2026-12-10T07:02:32.819Z",
       "history": [
         {
@@ -7916,7 +7985,7 @@
       "publishedAt": "2026-11-02T00:00:00+11:00",
       "deadline": "2027-01-26T00:30:00+11:00",
       "firstSeen": "2026-11-02T01:13:36.742Z",
-      "lastSeen": "2026-12-17T01:30:42.811Z",
+      "lastSeen": "2026-12-18T06:50:31.788Z",
       "updatedAt": "2026-11-23T07:57:14.433Z",
       "history": [
         {
@@ -8276,7 +8345,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-28T00:52:49.470Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z"
+      "lastSeen": "2026-12-18T06:49:31.778Z"
     },
     {
       "id": "lnc-legales:543642c5f142ea48",
@@ -9304,7 +9373,7 @@
       "publishedAt": "2026-10-26T00:00:00+11:00",
       "deadline": "2026-11-20T00:00:00+11:00",
       "firstSeen": "2026-10-26T22:10:34.036Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "wallis-futuna:f1ebec1fcb0094cb",
@@ -9480,7 +9549,7 @@
       "publishedAt": "2026-10-23T00:00:00+11:00",
       "deadline": "2026-11-17T00:00:00+11:00",
       "firstSeen": "2026-10-26T22:10:34.036Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "updatedAt": "2026-11-09T01:21:59.197Z",
       "history": [
         {
@@ -10123,7 +10192,7 @@
       "publishedAt": "2026-10-21T00:00:00+11:00",
       "deadline": "2026-10-13T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -10453,7 +10522,7 @@
       "publishedAt": "2026-10-20T00:00:00+11:00",
       "deadline": "2026-11-09T00:00:00+11:00",
       "firstSeen": "2026-10-20T17:02:47.033Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "province-sud-avis:eea90eb1227c2c37",
@@ -10465,7 +10534,7 @@
       "publishedAt": "2026-10-20T00:00:00+11:00",
       "deadline": "2026-11-09T00:00:00+11:00",
       "firstSeen": "2026-10-20T17:02:47.033Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "marchespublics-nc:c5d-3500",
@@ -10975,7 +11044,7 @@
       "url": "https://www.province-sud.nc/aops/aa/avis-dattribution-de-marche-public-deres-octobre-2026/",
       "publishedAt": "2026-10-19T00:00:00+11:00",
       "firstSeen": "2026-10-19T19:56:01.239Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "marchespublics-nc:f4g-3486",
@@ -12753,7 +12822,7 @@
       "publishedAt": "2026-10-09T00:00:00+11:00",
       "deadline": "2026-11-12T00:00:00+11:00",
       "firstSeen": "2026-10-09T01:10:10.436Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z"
+      "lastSeen": "2026-12-18T06:49:33.244Z"
     },
     {
       "id": "marchespublics-nc:r8t-3459",
@@ -13564,7 +13633,7 @@
       "deadline": "2027-01-04T12:00:00+11:00",
       "lots": 7,
       "firstSeen": "2026-10-08T09:13:16.353Z",
-      "lastSeen": "2026-12-17T01:30:42.811Z",
+      "lastSeen": "2026-12-18T06:50:31.788Z",
       "seed": true,
       "updatedAt": "2026-11-10T19:34:22.719Z",
       "history": [
@@ -14317,7 +14386,7 @@
       "publishedAt": "2026-09-29T00:00:00+11:00",
       "deadline": "2026-11-03T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true,
       "updatedAt": "2026-10-11T18:54:51.786Z",
       "history": [
@@ -14543,7 +14612,7 @@
       "publishedAt": "2026-09-28T00:00:00+11:00",
       "deadline": "2026-10-23T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -14795,7 +14864,7 @@
       "publishedAt": "2026-09-23T00:00:00+11:00",
       "deadline": "2026-10-19T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -15136,7 +15205,7 @@
       "publishedAt": "2026-09-21T00:00:00+11:00",
       "deadline": "2026-10-12T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -15316,7 +15385,7 @@
       "publishedAt": "2026-09-18T00:00:00+11:00",
       "deadline": "2026-10-26T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -15329,7 +15398,7 @@
       "publishedAt": "2026-09-18T00:00:00+11:00",
       "deadline": "2026-10-26T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -15342,7 +15411,7 @@
       "publishedAt": "2026-09-18T00:00:00+11:00",
       "deadline": "2026-10-14T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -15781,7 +15850,7 @@
       "url": "https://www.province-sud.nc/aops/apc/daem-apc-02-26/",
       "publishedAt": "2026-09-15T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -15792,7 +15861,7 @@
       "url": "https://www.province-sud.nc/aops/aa/202608/",
       "publishedAt": "2026-09-15T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -15876,7 +15945,7 @@
       "url": "https://www.province-sud.nc/aops/aa/avis-dattribution-de-marche-public-daem-aout-2026/",
       "publishedAt": "2026-09-14T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -15888,7 +15957,7 @@
       "url": "https://www.province-sud.nc/aops/apc/avis-dappel-public-a-concurrence-ndaem-apc-15-26-entretien-anti-graffitis-des-ouvrages-dart-sur-les-voies-express-de-la-province-sud/",
       "publishedAt": "2026-09-14T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16132,7 +16201,7 @@
       "url": "https://www.province-sud.nc/aops/ao/avis-dappel-doffre-ndaem-ao-13-26-maintenance-et-entretien-des-installations-de-climatisation-ventilation-et-traitement-dair-des-batiments-alloues-a-la-province-sud/",
       "publishedAt": "2026-09-07T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16144,7 +16213,7 @@
       "url": "https://www.province-sud.nc/aops/apc/daem-ao-09-26/",
       "publishedAt": "2026-09-07T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16156,7 +16225,7 @@
       "url": "https://www.province-sud.nc/aops/ao/daem-ao-15-25/",
       "publishedAt": "2026-09-07T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16209,7 +16278,7 @@
       "url": "https://www.province-sud.nc/aops/apc/avis-dappel-public-a-concurrence-ndpass-apc-02-26-gestion-du-parc-de-materiel-medical-mis-a-la-disposition-de-beneficiaires-du-regime-daide-medicale-gere-par-la-province-sud/",
       "publishedAt": "2026-09-04T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16221,7 +16290,7 @@
       "url": "https://www.province-sud.nc/aops/apc/avis-dappel-public-a-concurrence-n-daem-apc-16-26-travaux-de-curage-de-fosses-sur-les-routes-provinciales-sud/",
       "publishedAt": "2026-09-04T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16233,7 +16302,7 @@
       "url": "https://www.province-sud.nc/aops/apc/avis-dappel-public-a-concurrence-n-daem-apc-14-26-travaux-de-reprofilage-daccotements-sur-les-routes-provinciales-sud/",
       "publishedAt": "2026-09-04T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16244,7 +16313,7 @@
       "url": "https://www.province-sud.nc/aops/apc/apc-deres0309-restauration-de-linternat-provincial-henriette-pentecost-durant-lannee-scolaire-2027/",
       "publishedAt": "2026-09-03T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16258,7 +16327,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -16309,7 +16378,7 @@
       "url": "https://www.province-sud.nc/aops/apc/ao-dpass09001-contrats-de-prestations-medico-sociales-pour-la-direction-de-laction-sanitaire-et-sociale-pour-lannee-2027/",
       "publishedAt": "2026-09-02T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16369,7 +16438,7 @@
       "url": "https://www.province-sud.nc/aops/apc/dddt-apc-03-26/",
       "publishedAt": "2026-09-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16380,7 +16449,7 @@
       "url": "https://www.province-sud.nc/aops/apc/dddt-apc-02-26/",
       "publishedAt": "2026-09-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16568,7 +16637,7 @@
       "url": "https://www.province-sud.nc/aops/ao/ao-del-ssp-08-2026/",
       "publishedAt": "2026-08-17T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16626,7 +16695,7 @@
       "url": "https://www.province-sud.nc/aops/ao/dddtao-01-2026/",
       "publishedAt": "2026-08-12T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16714,7 +16783,7 @@
       "url": "https://www.province-sud.nc/aops/apc/apcderes060/",
       "publishedAt": "2026-08-06T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -16728,7 +16797,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -16775,7 +16844,7 @@
       "url": "https://www.province-sud.nc/aops/ao/daem-ao-06-26/",
       "publishedAt": "2026-08-04T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -17285,7 +17354,7 @@
       "url": "https://www.province-sud.nc/aops/aa/attribution-de-marche-public-dsin-juillet-2026/",
       "publishedAt": "2026-07-09T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -17387,7 +17456,7 @@
       "url": "https://www.province-sud.nc/aops/ao/avis-dappel-doffre-n-daem-ao-11-26-exploitation-de-la-desserte-maritime-de-passagers-entre-noumea-et-lile-des-pins/",
       "publishedAt": "2026-07-02T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -17399,7 +17468,7 @@
       "url": "https://www.province-sud.nc/aops/daem-ao-14-25/",
       "publishedAt": "2026-07-02T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -17411,7 +17480,7 @@
       "url": "https://www.province-sud.nc/aops/ao/ao-deres-0207/",
       "publishedAt": "2026-07-02T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -17504,7 +17573,7 @@
       "url": "https://www.province-sud.nc/aops/aa/avis-dattribution-de-marche-public-daem-juillet-2026/",
       "publishedAt": "2026-07-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -17515,7 +17584,7 @@
       "url": "https://www.province-sud.nc/aops/aa/avis-dattribution-de-marche-public-deres-juillet-2026/",
       "publishedAt": "2026-07-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -17527,7 +17596,7 @@
       "url": "https://www.province-sud.nc/aops/apc/apcderes0107/",
       "publishedAt": "2026-07-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -17562,7 +17631,7 @@
       "url": "https://www.province-sud.nc/aops/ao/avis-dappel-doffre-n-daem-07-26-reamenagement-et-extension-de-laccueil-et-renovation-de-la-maison-de-la-nature-au-parc-provincial-zoologique-et-forestier-ppzf-michel-corbasson-a-noum/",
       "publishedAt": "2026-06-26T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -17752,7 +17821,7 @@
       "url": "https://www.province-sud.nc/aops/aa/avis-dattribution-de-marche-public-daem-mois-de-juin-2026/",
       "publishedAt": "2026-06-01T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -17846,7 +17915,7 @@
       "url": "https://www.province-sud.nc/aops/apc/avis-dappel-public-a-concurrence-modificatif-n1-daem-apc-08-26-etude-de-risques-et-dimpact-environnemental-projet-viaduc-mont-dore/",
       "publishedAt": "2026-05-26T00:00:00+11:00",
       "firstSeen": "2026-10-08T09:12:56.137Z",
-      "lastSeen": "2026-12-17T01:29:46.345Z",
+      "lastSeen": "2026-12-18T06:49:33.244Z",
       "seed": true
     },
     {
@@ -17934,7 +18003,7 @@
         "Égalité des genres et des droits interfamiliaux"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18084,7 +18153,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18137,7 +18206,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18300,7 +18369,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18467,7 +18536,7 @@
         "Environnement"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18519,7 +18588,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18533,7 +18602,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18547,7 +18616,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18561,7 +18630,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18575,7 +18644,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18589,7 +18658,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18603,7 +18672,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -18962,7 +19031,7 @@
         "Développement des entreprises"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -19151,7 +19220,7 @@
         "Égalité des genres et des droits interfamiliaux"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -19219,7 +19288,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -19233,7 +19302,7 @@
         "Art et culture"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
@@ -19380,7 +19449,7 @@
         "Égalité des genres et des droits interfamiliaux"
       ],
       "firstSeen": "2026-10-08T07:01:10.792Z",
-      "lastSeen": "2026-12-17T01:29:44.731Z",
+      "lastSeen": "2026-12-18T06:49:31.778Z",
       "seed": true
     },
     {
